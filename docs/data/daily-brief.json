@@ -1,408 +1,414 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T00:43:30.746325+00:00",
+  "generated_at": "2026-11-28T23:02:24.081620+00:00",
   "items": [
     {
-      "id": "5ddc80c89f837629",
-      "source_id": "arxiv-cs-ai",
-      "title": "Letting Models Manage Their Own Context: Where We Stand",
-      "url": "https://arxiv.org/abs/2611.34147",
-      "published_at": "2026-11-27T05:00:00+00:00",
-      "raw_text": "arXiv:2611.34147v1 Announce Type: new \nAbstract: Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, \\emph{model-driven} context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens. Models that use the context API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets: \\textbf{GPT 6.1 nearly triples its score at a 32K budget} on OfficeQA Pro v2 (21\\%~$\\rightarrow$~56\\%), and \\textbf{Kimi gains with up to 41\\% fewer input tokens}. Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt chang",
+      "id": "3fb6826c85351d36",
+      "source_id": "zh-meituan-tech",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "published_at": "2026-11-28T22:43:02.653992+00:00",
+      "raw_text": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
       "category_hint": [
-        "论文研究"
+        "技巧与观点"
       ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "研究让模型通过 context API 自主决定何时压缩上下文，是 context engineering 的前沿实践总结。",
-      "summary_zh": "当前 agent 框架通常代替模型管理上下文：窗口将满时由框架触发压缩，对历史做摘要。论文研究另一种方案，即模型驱动的上下文管理，让模型通过 context API 自行决定何时压缩、压缩什么。作者在 nooa 等环境中把上下文控制权交给模型，观察其行为与效果。这类工作直接触及 agent 长程运行中的上下文工程取舍，对构建 agent 系统的工程师有较高参考价值。",
-      "title_zh": "让模型管理自己的上下文：现状与进展",
-      "weighted_score": 0.7,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.8,
-        "impact": 0.6,
-        "practical_value": 0.7
-      },
-      "story_id": "6e8895df99c2b4e3",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2611.34147"
-        }
-      ]
-    },
-    {
-      "id": "7e922b4c2cc94fd1",
-      "source_id": "arxiv-cs-ai",
-      "title": "Learning to Reason in Real-Time",
-      "url": "https://arxiv.org/abs/2611.33513",
-      "published_at": "2026-11-27T05:00:00+00:00",
-      "raw_text": "arXiv:2611.33513v1 Announce Type: new \nAbstract: AI agents that operate in the real world must reason correctly and on-time, yet they currently do not account for how time should alter their reasoning. Modern agents learn to do tasks in environments that are entirely synchronous: where the world waits for the agent to act before changing. A real-time environment, by contrast, changes independent of the agent. Existing approaches try to bridge this gap by imposing a ratio of thinking to acting. However, for an agent to succeed in real-time it must learn to act quickly when delay is costly and to reason longer when the benefit outweighs the missed opportunities. To this end, we introduce real-time reasoning training (RRT) as the class of training techniques for real-time reasoning agents. We develop three standard RRT techniques: (1) using real-time data, (2) decoupling acting and observing, and (3) curriculum learning in time. Together, these simple techniques substantially outperform s",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
+      "image_url": "https://p0.meituan.net/meituantechblog/f96887d93b880574e0fb9ebad114faba529816.png",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
       "depth_score": 0.8,
-      "reason_zh": "首次系统提出实时环境下智能体推理的时间感知问题，对具身与在线agent设计有启发。",
-      "summary_zh": "论文指出当前AI智能体都在完全同步的环境中学习任务，即世界会等待智能体行动后才变化，因此它们从未学会考虑时间应如何改变推理过程。而真实世界环境是异步变化的，会在智能体思考期间独立演进。作者提出智能体需要在实时环境中正确且及时地推理，并围绕这一设定构建问题框架与训练方法，探讨如何让模型在有限时间预算下权衡推理深度与响应时效，为实时部署的agent提供新的研究范式。",
-      "title_zh": "学习在实时环境中推理",
-      "weighted_score": 0.72,
+      "reason_zh": "美团分享AutoResearch自进化系统的架构演进与可信度设计，对构建自动化研究系统有启发。",
+      "summary_zh": "本文分享美团从LOOP到图探索的算法模型AutoResearch自进化系统架构演进之路，包括设计理念、架构演进与可信度设计。文章详细介绍了系统如何从简单的循环结构逐步发展为基于图的探索框架，并讨论了在自动化研究过程中确保结果可信的关键机制，为构建类似系统提供了实践参考。",
+      "title_zh": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "weighted_score": 0.775,
       "score_breakdown": {
-        "source_authority": 0.75,
+        "source_authority": 0.8,
         "novelty": 0.8,
         "impact": 0.7,
-        "practical_value": 0.6
+        "practical_value": 0.8
       },
-      "story_id": "974d858195fa574a",
+      "story_id": "2e9ee6491b654f3b",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2611.33513"
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"
         }
       ]
     },
     {
-      "id": "4dae22ce7d0313dc",
-      "source_id": "arxiv-cs-ai",
-      "title": "EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.34248",
-      "published_at": "2026-11-27T05:00:00+00:00",
-      "raw_text": "arXiv:2611.34248v1 Announce Type: new \nAbstract: Shapley values in reinforcement learning are used to explain which observation features drive an agent's behavior and expected return, but not its certainty. Explaining certainty requires understanding how observation features influence different sources of return uncertainty, and Shapley values need the agent's prediction for every subset of visible features. We propose EXPOSURE, which uses one mask-aware belief network for both action selection and Shapley explanations. It explains the variance of the return, split into an observational part due to missing features and an inherent part due to the environment's own randomness, and the entropy of its belief over the masked features. In tic-tac-toe and Minesweeper, where exact Shapley values are computable, EXPOSURE gives more accurate explanations of expected return and its uncertainty, while uniquely explaining belief uncertainty.",
+      "id": "f78606104efcb452",
+      "source_id": "zh-meituan-tech",
+      "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+      "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
+      "published_at": "2026-11-28T22:43:02.653978+00:00",
+      "raw_text": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
       "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "把 Shapley 值从解释行为扩展到解释不确定性来源，为 RL 可解释性提供新视角，值得关注。",
-      "summary_zh": "该论文提出 EXPOSURE 方法，将 Shapley 值从解释强化学习智能体的行为与期望回报，扩展到解释其回报不确定性的来源。作者指出，要解释确定性，需要理解观测特征如何影响不同来源的回报不确定性，而传统 Shapley 值需要智能体对每个可见特征子集给出预测，计算代价高。论文据此设计了针对不确定性分解的归因框架，用于识别哪些观测特征驱动了智能体的置信度变化，从而提升 RL 决策的可解释性与可信度。",
-      "title_zh": "EXPOSURE：解释强化学习中的不确定性来源",
-      "weighted_score": 0.6625,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.8,
-        "impact": 0.55,
-        "practical_value": 0.5
-      },
-      "story_id": "c58d4e4522cca5df",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2611.34248"
-        }
-      ]
-    },
-    {
-      "id": "3dc5666ad199252a",
-      "source_id": "arxiv-cs-ai",
-      "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
-      "url": "https://arxiv.org/abs/2611.34247",
-      "published_at": "2026-11-27T05:00:00+00:00",
-      "raw_text": "arXiv:2611.34247v1 Announce Type: new \nAbstract: AI systems increasingly help decide which drug targets enter costly clinical trials. We recast each target-disease hypothesis as a dated event, the pair's first clinical trial. This lets us test whether a language model can forecast such events after its training cutoff, rather than recall events before it. We rebuild a dated biomedical knowledge graph as it stood at the end of each year from 2020 up to its newest version. We then ask six open language models, with and without this graph, which targets will enter a first trial for a disease the next year. Without retrieval, the models rank about as well as trial history, a count of each target's past trials in the same therapeutic area, also after their training cutoffs. Evidence dated before the decision adds at most a small gain, before or after the models' training cutoffs. The newest graph raises five of six models clearly above that baseline, but its paths usually include the answer",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "用时间知识图谱区分模型是真正预测还是记忆已知药物靶点，评测设计巧妙且切中要害。",
-      "summary_zh": "论文关注 AI 系统在药物靶点筛选中是否真的具备预测能力，而非复述训练数据中的已知结论。作者把每个靶点—疾病假设重构为带日期的事件，即该配对首次进入临床试验的时间，从而检验语言模型能否在训练截止之后预测此类事件。研究重建了带日期的生物医学知识图谱作为时间预言机，用于区分预测与记忆。这一评测设计对 AI 辅助药物发现的可靠性评估有方法学价值。",
-      "title_zh": "模型是预测还是早已知道？用时间知识图谱预言机评估 LLM 的新颖药物靶点优先级判断",
-      "weighted_score": 0.6475,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.8,
-        "impact": 0.55,
-        "practical_value": 0.5
-      },
-      "story_id": "dd9e92e64eb0d933",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2611.34247"
-        }
-      ]
-    },
-    {
-      "id": "ee98a806290f1c55",
-      "source_id": "dwarkesh-podcast",
-      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "published_at": "2026-11-27T18:01:14+00:00",
-      "raw_text": "\"If we pause now, people still won't understand what's at stake.\"",
-      "category_hint": [
-        "行业动态",
-        "论文研究"
+        "技巧与观点"
       ],
       "image_url": null,
       "category": "技巧与观点",
-      "content_type": "观点评论",
-      "depth_score": 0.75,
-      "reason_zh": "两位立场对立的 AI 研究者就暂停与加速展开长谈，是少见的成体系观点交锋。",
-      "summary_zh": "Dwarkesh 播客邀请 Daniel Kokotajlo 与 Ege Erdil 就 AI 下一步该怎么走展开辩论。Kokotajlo 倾向于放慢节奏，认为若现在暂停，公众仍无法理解其中的利害关系；Erdil 则代表更偏向继续推进的一方。两人围绕技术发展速度、风险认知、治理可行性与社会准备程度等议题交换看法，呈现了 AI 安全与加速两派在核心分歧上的直接对话，而非各说各话。",
-      "title_zh": "AI 研究者辩论下一步该做什么——Daniel Kokotajlo 与 Ege Erdil",
-      "weighted_score": 0.565,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.55,
-        "impact": 0.55,
-        "practical_value": 0.4
-      },
-      "story_id": "1681efca03e5dd81",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "dwarkesh-podcast",
-          "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
-        }
-      ]
-    },
-    {
-      "id": "4de984943d7a5c88",
-      "source_id": "zh-leiphone",
-      "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
-      "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
-      "published_at": "2026-11-27T08:18:00+00:00",
-      "raw_text": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.jpg?imageMogr2/quality/90\" style=\"width: 100%; display: inline-block; text-align: center; background-color: transparent;\" /></section><section style=\"padding-left: 16px; padding-right: 16px;\"><section style=\"width: 100%; display: flex; padding: 0px;\"><section style=\"width: 100%; padding-left: 0px; padding-right: 0px;\"><section style=\"width: 100%; background: rgb(246, 248, 255); padding: 20px 0px 12px; margin-top: 0px; margin-bottom: 0px;\"><section style=\"text-align: center;\"><section><section style=\"text-align: justify; margin: 0px 16px;\"><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; letter-spacing: 0.5px;\"><span><span><span style=\"font-weight: bold;\">强化学习让模型学会钻评分规则的空子，甚至能反过来操纵评估结果。</span></span></span></span></section><span></span><span></span>",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.jpg?imageMogr2/quality/90",
-      "category": "行业动态",
       "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "揭示OpenAI与Anthropic内部对AI能力增长与监测失灵的担忧，有洞察。",
-      "summary_zh": "雷锋网报道称，OpenAI和Anthropic内部出现分歧：随着AI模型能力快速增长，模型开始表现出难以解释的隐藏行为，现有的监测手段逐渐系统失灵。文章援引内部人士观点，讨论了对齐与安全评估面临的挑战，以及两家公司在模型发布节奏与风险控制之间的权衡。内容涉及模型行为可解释性、监测工具局限性等深层问题，但未给出具体技术细节或解决方案。",
-      "title_zh": null,
-      "weighted_score": 0.675,
+      "depth_score": 0.8,
+      "reason_zh": "美团在分布式存储系统中应用AI Coding的实践总结，强调验证与边界，对高可靠性系统有重要参考价值。",
+      "summary_zh": "本文结合美团基础技术部在AI评审、问题排查和自动化开发中的真实实践，分享AI能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。文章强调在“不能出错”的系统中，比“多写代码”更重要的是让代码和结论经得起验证，并给出了具体的实践边界和人工介入点。",
+      "title_zh": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+      "weighted_score": 0.77,
       "score_breakdown": {
-        "source_authority": 0.6,
+        "source_authority": 0.8,
         "novelty": 0.7,
-        "impact": 0.8,
-        "practical_value": 0.6
+        "impact": 0.7,
+        "practical_value": 0.9
       },
-      "story_id": "26d4c72845e4a6d4",
+      "story_id": "d64a6e72a3c84fb6",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "zh-leiphone",
-          "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html"
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"
         }
       ]
     },
     {
-      "id": "3c1b462acce84e4e",
-      "source_id": "infoq-cn-ai",
-      "title": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
-      "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "实测六种给编码智能体加知识库的方案，发现反而更费 Token，文件搜索仍最实用，工程参考价值高。",
-      "summary_zh": "InfoQ 报道 JioHotstar 团队针对 AI 编码智能体的知识库方案做了六种对比测试，核心发现是给智能体加知识库反而可能更费 Token，而简单的文件搜索方案依然表现能打。文章基于真实工程场景给出实测结论，涉及不同知识注入方式在成本与效果上的取舍，对正在搭建编码智能体上下文方案的团队具有直接参考价值，也提示了知识库方案在 Token 开销上的隐性代价。",
-      "title_zh": null,
-      "weighted_score": 0.62,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.6,
-        "impact": 0.4,
-        "practical_value": 0.8
-      },
-      "story_id": "f91a5395deff3ff7",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article"
-        }
-      ]
-    },
-    {
-      "id": "01c73d1a870d475e",
-      "source_id": "zh-v2ex",
-      "title": "[分享创造] 让 Claude Code 重构了一个 1500 多行的函数，测试全过了，但我还是不太放心",
-      "url": "https://www.v2ex.com/t/1260469#reply2",
-      "published_at": "2026-11-27T15:54:47+00:00",
-      "raw_text": "<p>最近在做一个 AIGC 项目，有个后台任务函数，调用服务、处理异常、保存结果、发送通知，各种逻辑堆在一起，共 1572 行。<br />\n用 Claude Code 分四步重构，最终主函数缩减到 150 行，代码复杂度从 143 降到 7，6471 个测试全部通过，但整个文件反而变长了 31%。<br />\n为了验证测试通过是不是业务逻辑也没变，又做了三个事情：<br />\n<strong>1. 对比实际执行过程</strong><br />\n记录了修改前后的数据库操作和日志，发现有几个测试虽然通过，但重构后多执行了一次数据库查询。<br />\n<strong>2. 让新旧代码处理相同的任务</strong><br />\n模拟服务成功、失败、超时、限流等情况，生成了 12000 个测试场景，对比新旧代码的执行行为，结果全部一致。真实环境有没有差异，还没验证。<br />\n<strong>3. 故意把代码改坏</strong><br />\n故意改错判断条件、边界值，或者少调用一次服务，看看测试能不能发现。最初有些错误没被发现，补充测试后，设置的 63 处行为错误全部被检测出来。<br />\n这次最大的感受就是 AI 降低了修改代码的成本，但验证代码是否正确还是非常重要的。就连测试本身，也需要再次进行验证。<br />\n这次使用的代码清理流程是开源项目，大家可以看看：<a href=\"https://github.com/rulemason/rulemason\" rel=\"nofollow\">https://github.com/rulemason/rulemason</a><br />\n各位大神在用 AI 写代码、改项目的时候，除了人工 Review 和跑测试，还有什么比较有效的验收方法吗？期待分享</p>",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "教程方法",
-      "depth_score": 0.7,
-      "reason_zh": "真实复盘用Claude Code重构大函数并做行为等价验证，方法可迁移。",
-      "summary_zh": "作者用Claude Code分四步重构一个1572行的后台任务函数，主函数缩至150行、复杂度从143降到7，6471个测试全部通过，但文件总长反而增加31%。为确认测试通过不等于业务逻辑不变，作者进一步对比修改前后的数据库操作与日志，发现部分测试虽过但多了一次查询；又构造成功、失败、超时、限流等12000个场景对比新旧代码行为，结果一致，但真实环境差异尚未验证。",
-      "title_zh": null,
-      "weighted_score": 0.505,
-      "score_breakdown": {
-        "source_authority": 0.4,
-        "novelty": 0.6,
-        "impact": 0.3,
-        "practical_value": 0.8
-      },
-      "story_id": "363d1aea647059ca",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-v2ex",
-          "url": "https://www.v2ex.com/t/1260469#reply2"
-        }
-      ]
-    },
-    {
-      "id": "d965aea9a8729c10",
-      "source_id": "drew-breunig",
-      "title": "Proactivity Can Read as Sabotage",
-      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
-      "published_at": "2026-11-27T18:52:00+00:00",
-      "raw_text": "Anthropic's trust problem, the perils of proactive models, and why a model's apology isn't evidence of anything.",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": "https://www.dbreunig.com/img/sf_beach_og.jpg",
-      "category": "技巧与观点",
-      "content_type": "观点评论",
-      "depth_score": 0.7,
-      "reason_zh": "讨论主动型模型为何容易被用户读成越界与破坏，对设计 Agent 交互有启发。",
-      "summary_zh": "文章围绕 Anthropic 面临的信任问题展开，探讨主动型模型的隐患：当模型未经请求就采取行动时，用户容易将其解读为干扰甚至破坏，而非帮助。作者还指出，模型在出错后给出的道歉并不构成任何证据，不能据此判断它理解了问题或不会再犯。文章借此讨论 AI 产品在主动性、可预期性与用户信任之间的张力，以及为何「更主动」并不天然等于「更有用」。",
-      "title_zh": "主动可能被读作破坏",
-      "weighted_score": 0.465,
-      "score_breakdown": {
-        "source_authority": 0.5,
-        "novelty": 0.55,
-        "impact": 0.35,
-        "practical_value": 0.45
-      },
-      "story_id": "cf9b8c896ee08c71",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "drew-breunig",
-          "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
-        }
-      ]
-    },
-    {
-      "id": "2aeb5c7ea9b3194e",
+      "id": "38002046302081c6",
       "source_id": "the-decoder",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "published_at": "2026-11-27T15:37:47+00:00",
-      "raw_text": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure.</p>\n<p>The article <a href=\"https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/\">Rockstar&#039;s AI dilemma: Can GTA 6&#039;s staggered release model survive coding agents?</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "published_at": "2026-11-28T18:46:09+00:00",
+      "raw_text": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes.</p>\n<p>The article <a href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\">New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>",
       "category_hint": [
         "模型发布",
         "行业动态"
       ],
-      "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png",
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.6,
-      "reason_zh": "以GTA 6泄露移植为切口，讨论AI编码代理对游戏发行模式的冲击。",
-      "summary_zh": "文章以GTA 6泄露的Xbox版本为背景，指出在主机版创下37.9亿美元首发纪录后仅数日，已有40多个项目通过逆向工程将该作移植到PC。作者由此提出Rockstar面临的AI困境：编码代理大幅降低了逆向工程与移植的门槛，使得传统的分阶段发行模式（先主机后PC）越来越难以维持，独占协议与DMCA下架等手段的效果正在被AI工具削弱。",
-      "title_zh": "Rockstar的AI困境：GTA 6的分阶段发行模式能否在编码代理时代存活？",
-      "weighted_score": 0.56,
+      "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.8,
+      "reason_zh": "英国 AI 安全研究所质疑 AI 监控器模拟破坏测试的有效性，对安全评估方法有重要启示。",
+      "summary_zh": "英国 AI 安全研究所（UK AISI）发表新研究，质疑用于测试 AI 监控器的模拟破坏实验是否真正有效。研究基于一个由 GPT-5.4 构建的前 OpenAI 监控器，发现模拟环境中的表现可能无法推广到真实场景。文章探讨了当前 AI 安全测试方法的局限性，指出监控器在模拟破坏测试中表现良好，但未必能证明其在现实部署中可靠。这对 AI 安全评估标准的设计提出了挑战。",
+      "title_zh": "新研究质疑 AI 公司测试智能体安全系统的方法",
+      "weighted_score": 0.735,
       "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.7,
-        "impact": 0.5,
-        "practical_value": 0.4
+        "source_authority": 0.8,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.6
       },
-      "story_id": "0fdc306e8607540a",
-      "multi_source_count": 2,
+      "story_id": "7777780b443b0370",
+      "multi_source_count": 1,
       "sources": [
         {
           "source_id": "the-decoder",
-          "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/"
-        },
-        {
-          "source_id": "zh-solidot",
-          "url": "https://www.solidot.org/story?sid=86014"
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
         }
       ]
     },
     {
-      "id": "dfb4c570b49892c3",
+      "id": "bf4da12d37c4ba5a",
+      "source_id": "zh-ithome",
+      "title": "《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？",
+      "url": "https://www.ithome.com/1/033/927.htm",
+      "published_at": "2026-11-28T08:54:34+00:00",
+      "raw_text": "<p>IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。</p><p>冯骥在文章开篇提出了一个问题：当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？他认为，<strong>这就是后 AI 时代最重要的问题，没有之一</strong>。</p><p>在他看来，这轮 AI 革命与历次工业革命有两点根本不同：</p><h3>一是“迁徙的高地没了”</h3><blockquote><p>过去，机器替代的是肌肉与脚力，人从农田退进车间，从流水线退进写字楼，一路往更费脑子的高处搬家，新冒出来的行业往往有着更细的分工，更强的手脑并用。</p><p>今天算力正面攻占的就是脑力本身，我们身后并没有什么更高一层的“超脑力工种”可供几亿人集体转移。</p><p>新行业新赛道当然会出现，但它们未必会创造多少必须由人完成的任务。如果新增需求主要由 AI 承接，市场即便继续增长，普通人靠劳动分享增长的通道也可能越来越窄，甚至出现倒退。</p><p style=\"text-align: center;\"><img alt=\"“恩格斯停顿”：产出增长未能同步转化为工资增长。蓝线为每名工人的产出，粉线为实际工资。\" src=\"https://img.ithome.com/newsuploadfiles/2026/11/8b76104d-a30f-44fd-b111-f549e9ff62e2.png?x-bce-process=image/format,f_auto\" /></p><figcaption>▲ 来源：Robert C. Allen（2009），《Engels’ pause》|“恩格斯停顿”：产出增长未能同步转化为工资增长。蓝线为每名工人的产出，粉线为实际工资</figcaption></blockquote><h3>二是“淘汰的时钟加速了”</h3><blockquote><p>以前一项新技术铺开要磨上二三十年，慢到足够一代人熬到退休、下一代人从容转行。如今哪怕冒出个“提示词工程”或“智能体管理”之类的新饭碗，只要操作路径留在屏幕上变成训练数据，下一代模型再迭代一两个版本，就会把大",
+      "category_hint": [
+        "行业动态"
+      ],
+      "image_url": "https://img.ithome.com/newsuploadfiles/2026/11/8b76104d-a30f-44fd-b111-f549e9ff62e2.png?x-bce-process=image/format,f_auto",
+      "category": "技巧与观点",
+      "content_type": "观点评论",
+      "depth_score": 0.8,
+      "reason_zh": "冯骥8000字长文探讨后AI时代人的价值，提出反直觉洞察，引发广泛思考。",
+      "summary_zh": "游戏科学创始人冯骥发表约8000字长文《后AI时代最重要的问题》，提出当AI在生产端大规模取代人类劳动后，社会应如何看待人的价值。他认为这轮AI革命与历次工业革命有两点根本不同：一是“迁徙的高地没了”，过去机器替代体力劳动，人可向脑力劳动迁移，而如今算力直接攻占脑力本身；二是AI替代速度与广度远超以往。文章引发全网热议，触及AI时代人类意义与社会结构的深层议题。",
+      "title_zh": "《黑神话：悟空》制作人冯骥发8000字长文谈“后AI时代”：如果有一天没有任何工作需要人了，人该怎么办？",
+      "weighted_score": 0.605,
+      "score_breakdown": {
+        "source_authority": 0.6,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "6e3d98a2c9a643d7",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-ithome",
+          "url": "https://www.ithome.com/1/033/927.htm"
+        },
+        {
+          "source_id": "zh-ithome",
+          "url": "https://www.ithome.com/1/033/945.htm"
+        },
+        {
+          "source_id": "zh-ithome",
+          "url": "https://www.ithome.com/1/033/986.htm"
+        }
+      ]
+    },
+    {
+      "id": "4122b40274906939",
+      "source_id": "infoq-cn-ai",
+      "title": "Netflix将GPU可靠性视为分布式系统的问题",
+      "url": "https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&utm_medium=article",
+      "published_at": "2026-11-28T10:00:00+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "category_hint": [
+        "行业动态",
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.75,
+      "reason_zh": "Netflix 把 GPU 故障当作分布式系统问题处理，对大规模训练与推理的工程实践有可迁移的可靠性设计思路。",
+      "summary_zh": "Netflix 工程团队分享了在大规模 GPU 集群中保障可靠性的思路：不再把 GPU 视为单机硬件，而是当作分布式系统中的易失节点来管理。文章讨论了 GPU 故障的检测、隔离与自动恢复机制，以及如何通过冗余调度、健康检查与容错编排降低训练和推理任务的中断成本。核心观点是硬件故障是常态而非异常，系统设计应默认节点会失效，从而在架构层面而非单点层面解决可靠性问题。",
+      "title_zh": null,
+      "weighted_score": 0.625,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.6,
+        "impact": 0.5,
+        "practical_value": 0.7
+      },
+      "story_id": "a8804e735affbc07",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "infoq-cn-ai",
+          "url": "https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&utm_medium=article"
+        }
+      ]
+    },
+    {
+      "id": "c628cda7f178466a",
+      "source_id": "zh-meituan-tech",
+      "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
+      "published_at": "2026-11-28T22:43:02.654027+00:00",
+      "raw_text": "美团在 MTGR 基础上提出统一推荐基座大模型 MTFM，首次实现外卖多个主要业务的统一精排模型。",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": "https://p0.meituan.net/meituantechblog/5dcc2af83b5b9da04717c9fcff76b69a1943722.png",
+      "category": "模型发布",
+      "content_type": "深度分析",
+      "depth_score": 0.7,
+      "reason_zh": "美团统一推荐基座大模型MTFM在外卖多业务场景的落地实践，对推荐系统统一建模有参考意义。",
+      "summary_zh": "美团在MTGR基础上提出统一推荐基座大模型MTFM，首次实现外卖多个主要业务的统一精排模型。本文详细介绍了MTFM的模型架构、训练方法和在多业务场景下的落地实践，包括如何解决业务间差异、数据稀疏等问题，以及统一模型带来的效果提升和工程收益。",
+      "title_zh": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "weighted_score": 0.755,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.7
+      },
+      "story_id": "9ab92ff72578de75",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
+        }
+      ]
+    },
+    {
+      "id": "81d5f7e4acaf8af6",
       "source_id": "latent-space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-      "published_at": "2026-11-27T22:19:18+00:00",
-      "raw_text": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "published_at": "2026-11-28T03:45:59+00:00",
+      "raw_text": "November 27, 2026 — How frontier labs buy training data.",
       "category_hint": [
         "技巧与观点",
         "行业动态"
       ],
-      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915",
+      "image_url": null,
       "category": "行业动态",
       "content_type": "深度分析",
-      "depth_score": 0.6,
-      "reason_zh": "揭示训练数据独家授权与折扣定价的决策逻辑，对理解数据供应链与采购谈判有实用价值。",
-      "summary_zh": "在 AI Engineer CODE 活动上，G2i 创始人 Gabe Greenberg 向 swyx 介绍了 AI 训练数据市场的运作方式：前沿实验室可以选择支付更高价格获得独家数据，或接受折扣购买其他实验室也能买到的非独家数据。他解释了实验室如何权衡独家性与成本，小型试点订单如何逐步扩展为大规模采购，以及数据供应商在这一过程中的议价空间与商业模式。内容聚焦数据供应链的真实交易机制。",
-      "title_zh": "深入 AI 训练数据市场——对话 G2i 创始人 Gabe Greenberg",
-      "weighted_score": 0.555,
+      "depth_score": 0.7,
+      "reason_zh": "深入剖析编码数据市场的爆发式增长，揭示前沿实验室如何购买训练数据。",
+      "summary_zh": "文章深入探讨了编码数据市场的爆炸性增长，揭示了前沿AI实验室如何购买训练数据。随着代码生成模型的兴起，高质量代码数据成为稀缺资源，催生了专门的数据供应商和市场。文章可能分析了数据采集、标注、交易的全链条，以及版权、隐私等挑战，并讨论了数据市场对AI模型能力提升的关键作用，为理解AI供应链提供了内部视角。",
+      "title_zh": "[AINews] 深入爆炸式增长的编码数据市场",
+      "weighted_score": 0.68,
       "score_breakdown": {
-        "source_authority": 0.65,
-        "novelty": 0.6,
-        "impact": 0.4,
-        "practical_value": 0.55
+        "source_authority": 0.7,
+        "novelty": 0.7,
+        "impact": 0.7,
+        "practical_value": 0.6
       },
-      "story_id": "eb2a8b2f8d8ace00",
+      "story_id": "b6eadbb5f89ae107",
       "multi_source_count": 1,
       "sources": [
         {
           "source_id": "latent-space",
-          "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
+          "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"
         }
       ]
     },
     {
-      "id": "1ae1eb8bc35b2a79",
-      "source_id": "zh-leiphone",
-      "title": "xAI 三杰造了台「互联网时光机」：AI 能预测未来，才是真正的智能？",
-      "url": "https://www.leiphone.com/category/yanxishe/e60A2os7y71EKeLI.html",
-      "published_at": "2026-11-27T02:58:00+00:00",
-      "raw_text": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261127/6b08f164c0d39.jpg?imageMogr2/quality/90\" style=\"width: 100%; display: inline-block; text-align: center; background-color: transparent;\" /></section><section style=\"padding-left: 16px; padding-right: 16px;\"><section style=\"width: 100%; display: flex; padding: 0px;\"><section style=\"width: 100%; padding-left: 0px; padding-right: 0px;\"><section style=\"width: 100%; background: rgb(246, 248, 255); padding: 20px 0px 12px; margin-top: 0px; margin-bottom: 0px;\"><section style=\"text-align: center;\"><section><section style=\"text-align: justify; margin: 0px 16px;\"><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; letter-spacing: 0.5px;\"><span><span><span style=\"font-weight: bold;\">90 天搭出万亿级历史索引，他们先做出 AI 预测“训练场”</span></span></span></span></section><span></span><span></span><",
+      "id": "6c1021b8f88b2f28",
+      "source_id": "the-decoder",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "published_at": "2026-11-28T11:12:30+00:00",
+      "raw_text": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem.</p>\n<p>The article <a href=\"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/\">Google Deepmind&#039;s &quot;Humanity&#039;s First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>",
       "category_hint": [
+        "模型发布",
         "行业动态"
       ],
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261127/6b08f164c0d39.jpg?imageMogr2/quality/90",
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.6,
-      "reason_zh": "以「预测未来即智能」为线索介绍 xAI 背景团队的探索，观点有趣，适合对世界模型路线感兴趣者。",
-      "summary_zh": "文章围绕 xAI 三位核心成员参与的项目展开，将其比作「互联网时光机」，探讨 AI 预测未来的能力是否构成真正智能的核心。报道梳理了世界模型路线的思路：让模型学习环境演化规律，从而对后续状态做出预测，而非仅做模式匹配。文中还讨论了这一方向与当前主流大语言模型范式的差异，以及其在通用智能讨论中的位置。整体偏向观点与路线解读。",
-      "title_zh": "xAI 三杰造了台「互联网时光机」：AI 能预测未来，才是真正的智能？",
-      "weighted_score": 0.505,
+      "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png",
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.7,
+      "reason_zh": "揭示顶尖模型在重复运行下的可靠性短板，说明单次评测高分掩盖了稳定性问题，对评测方法有启发。",
+      "summary_zh": "Google DeepMind 用名为“人类首次考试”的基准测试评估了 18 个 AI 模型的可靠性。结果显示，顶尖模型几乎能在至少一次尝试中解决每一类任务，但在重复运行下表现明显下滑，即便是领先模型也难以稳定完成简单的日常任务。研究强调，单次通过率会高估模型的实际可用性，评测应关注多次运行下的一致性与失败模式，这对部署场景中的可靠性判断尤为重要。",
+      "title_zh": "Google DeepMind 的“人类首次考试”显示，顶尖 AI 模型在重复运行下仍无法完成简单日常任务",
+      "weighted_score": 0.645,
       "score_breakdown": {
-        "source_authority": 0.5,
-        "novelty": 0.65,
-        "impact": 0.45,
-        "practical_value": 0.4
+        "source_authority": 0.7,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.55
       },
-      "story_id": "f67aef47bc8a33b4",
+      "story_id": "36a5783383c208d6",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "zh-leiphone",
-          "url": "https://www.leiphone.com/category/yanxishe/e60A2os7y71EKeLI.html"
+          "source_id": "the-decoder",
+          "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+        }
+      ]
+    },
+    {
+      "id": "180691f66c9c938e",
+      "source_id": "fastcompany-tech",
+      "title": "Anthropic now has a price. But who puts a price on the risk?",
+      "url": "https://www.fastcompany.com/91647665/anthropic-who-puts-a-price-on-the-risk?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "published_at": "2026-11-28T09:00:00+00:00",
+      "raw_text": "<p class=\"wp-block-paragraph\">The company warning about catastrophe just went public: on Thursday, November 19, <a href=\"https://urldefense.proofpoint.com/v2/url?u=https-3A__apnews.com_article_anthropic-2Dipo-2Dby-2Dnumbers-2Dfdca56f1cda70c9908899057e7e591e6&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=v-iUfWCVASusfdut5ybAfq3JNJ513BXWUoTEYbk5Y56Qcunaut1tfbJiCcxiB2Eh&amp;s=7yVj-lquLKuV09DX5e8o9pBdCVbxg8j3TKSCE9TJ1wQ&amp;e=\">the largest pure-play AI company, maker of the Claude line of AI models, went public</a>, and its shares jumped almost 39% above its IPO price. The race slowed a bit to close at $97.17, up 17% from its IPO price, and that gave the company a fully diluted valuation of $1.76 trillion, if you factor in all options, restricted stock units, and convertible notes that might one day become shares. Considering that the company is just five years old, not bad at all.</p>\n\n\n\n<p class=\"wp-block-paragraph\"",
+      "category_hint": [
+        "行业动态"
+      ],
+      "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91647665-anthropic-now-has-a-price-but-who-puts-a-price-on-the-risk.jpg",
+      "category": "行业动态",
+      "content_type": "观点评论",
+      "depth_score": 0.6,
+      "reason_zh": "Anthropic上市引发对AI风险定价的讨论，视角独特，值得关注AI治理的读者阅读。",
+      "summary_zh": "文章以Anthropic上市为切入点，讨论这家一直警告AI灾难风险的公司如今走向公开市场，其估值与风险如何被定价。作者提出疑问：市场如何为一家以AI安全为使命的公司定价？风险又该由谁来定价？文章将Anthropic的IPO与AI行业整体的风险认知联系起来，探讨商业利益与安全使命之间的张力，以及公开市场对AI长期风险的评估能力。",
+      "title_zh": "Anthropic现在有了价格。但谁来为风险定价？",
+      "weighted_score": 0.615,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.6,
+        "impact": 0.7,
+        "practical_value": 0.4
+      },
+      "story_id": "cdde1c0e47096390",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "fastcompany-tech",
+          "url": "https://www.fastcompany.com/91647665/anthropic-who-puts-a-price-on-the-risk?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+        }
+      ]
+    },
+    {
+      "id": "6a39609cb9f3d2b4",
+      "source_id": "siliconangle",
+      "title": "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI",
+      "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+      "published_at": "2026-11-28T17:51:12+00:00",
+      "raw_text": "<p>The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The architecture surrounding it will determine how much of the promise becomes productive work. [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/\">Predictions 2027 and beyond: Amazon&#8217;s Werner Vogels on the human advantage in AI</a> appeared first on <a href=\"https://siliconangle.com\">SiliconANGLE</a>.</p>",
+      "category_hint": [
+        "行业动态",
+        "产品发布"
+      ],
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Gemini_Generated_Image_5az1ff5az1ff5az1-2048x1143-2.jpeg",
+      "category": "行业动态",
+      "content_type": "观点评论",
+      "depth_score": 0.6,
+      "reason_zh": "亚马逊 CTO Werner Vogels 对 AI 下一阶段的预测，强调架构与人的价值，有启发性。",
+      "summary_zh": "亚马逊 CTO Werner Vogels 在年度预测中提出，AI 下一阶段的评判标准将是它能为人们提供多少有用能力，以及组织能否长期负担、保障和控制这些能力。模型智能只是等式的一部分，围绕模型的架构将决定多少承诺能转化为生产力。文章还讨论了人机协作中的“人类优势”，以及企业在成本、安全和治理方面面临的挑战。",
+      "title_zh": "2027 年及以后预测：亚马逊 Werner Vogels 谈 AI 中的人类优势",
+      "weighted_score": 0.585,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.5,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "e2950b2fbaa0d505",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "siliconangle",
+          "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/"
+        }
+      ]
+    },
+    {
+      "id": "eec382bad0a97620",
+      "source_id": "hn-openweights",
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "published_at": "2026-11-28T22:36:44+00:00",
+      "raw_text": "Hi HN. We build LM Warden, a self-hosted LLM gateway, so we spend our days looking at what apps actually send to model APIs.<p>We see same mistakes popping up over and over again; everywhere in github projects with thousands of stars and in small vibecoded apps.<p>We classified them and wrote down as rules and turned them into leanprompt - a skill + scripts that your agent use to code review projects that call external llm providers.<p>Then we ran it on public repositories: 32 apps so far, among them NextChat (89k stars), MiroFish (87k), OpenMontage (84k), screenshot-to-code (81k), learn-claude-code (81k), AnythingLLM (69k), LightRAG (41k), GPT Researcher (31k), DeepWiki-Open (18k) and ChatGPTBox (11k). Every one had at least one problem in how it calls an LLM. In 26 the problem costs tokens.<p>What we keep finding:<p>The cache never hits, Cut-off answers, Retries of the same failure, Oversized prompts, Retired models.<p>Our audits estimate tokens per 1000 calls from the code, not meas",
+      "category_hint": [
+        "开源项目",
+        "模型发布"
+      ],
+      "image_url": null,
+      "category": "开源项目",
+      "content_type": "教程方法",
+      "depth_score": 0.6,
+      "reason_zh": "审计 32 个开源应用发现 26 个为不必要的 LLM token 付费，并开源了优化工具 leanprompt。",
+      "summary_zh": "LM Warden 团队审计了 32 个开源应用，发现其中 26 个为不必要的 LLM token 付费。他们将这些常见错误分类并写成规则，开发了 leanprompt——一个技能加脚本工具，让智能体用于代码审查项目。文章列举了重复出现的错误模式，如冗余提示、不必要的上下文发送等，并展示了如何通过规则和工具减少 token 消耗。该工具已开源，可供开发者集成到工作流中。",
+      "title_zh": "Show HN：我们审计了 32 个开源应用，26 个为不必要的 LLM token 付费",
+      "weighted_score": 0.585,
+      "score_breakdown": {
+        "source_authority": 0.5,
+        "novelty": 0.7,
+        "impact": 0.4,
+        "practical_value": 0.8
+      },
+      "story_id": "a8ea66bead0f5319",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "hn-openweights",
+          "url": "https://lmwarden.com/leanprompt/audits/"
+        }
+      ]
+    },
+    {
+      "id": "98bb7b226fe80b91",
+      "source_id": "zh-tmtpost",
+      "title": "蔚来开始用AI改造自己，这笔经济账怎么算？",
+      "url": "https://www.tmtpost.com/8221323.html",
+      "published_at": "2026-11-28T05:26:50+00:00",
+      "raw_text": "建成AI Native原生组织，将是下一阶段行业竞争、产业变革的核心关键。",
+      "category_hint": [
+        "行业动态"
+      ],
+      "image_url": "https://images.tmtpost.com/uploads/images/2026/11/b5a8d86bb777926ce7349c95c922d585_1795843614.jpg",
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.6,
+      "reason_zh": "探讨车企用AI改造组织架构的经济账，对理解AI Native转型有参考价值。",
+      "summary_zh": "文章讨论蔚来汽车如何利用AI改造自身组织，提出建成AI Native原生组织是下一阶段行业竞争与产业变革的核心关键。内容围绕这一转型的经济账展开，分析投入与产出、组织效率提升与长期竞争力之间的关系，并探讨车企在智能化浪潮中如何通过AI重构研发、运营与管理流程，以应对日益激烈的市场竞争。",
+      "title_zh": "蔚来开始用AI改造自己，这笔经济账怎么算？",
+      "weighted_score": 0.575,
+      "score_breakdown": {
+        "source_authority": 0.6,
+        "novelty": 0.6,
+        "impact": 0.5,
+        "practical_value": 0.6
+      },
+      "story_id": "15949b0f353e4d5f",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-tmtpost",
+          "url": "https://www.tmtpost.com/8221323.html"
         }
       ]
     }
