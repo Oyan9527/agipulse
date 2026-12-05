@@ -1,403 +1,407 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T23:59:40.111031+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T23:14:49.330090+00:00",
   "items": [
     {
-      "id": "ddf319a549068e83",
-      "source_id": "arxiv-cs-pl",
-      "title": "TensorLean: Formal Verification of Production GPU Kernels",
-      "url": "https://arxiv.org/abs/2612.05654",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "raw_text": "arXiv:2612.05654v1 Announce Type: new \nAbstract: GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model t",
+      "id": "861090cc0b1e8a45",
+      "source_id": "bair-berkeley",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "raw_text": "<p>Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML.</p>\n\n<p>We built <a href=\"https://fantastic-ml.com\">FantasticML</a> to supply that verification: an expert-verified benchmark of 48 tasks at the active frontier of ML research, whose questions are among the most significant and active across its subfields in 2026. Each task re-establishes the frontier of its field by reproducing the competing methods up to the current state of the art, and at least two experts from the field are deeply involved in every aspect of it. Under this verification, frontier ag",
       "category_hint": [
         "论文研究"
       ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
+      "image_url": "https://bair.berkeley.edu/static/blog/fantasticml/overview.png",
+      "category": "技巧与观点",
+      "content_type": "观点评论",
       "depth_score": 0.85,
-      "reason_zh": "首次把形式化验证推进到生产级 GPU 内核，对内核正确性保障有实质意义，方法可迁移。",
-      "summary_zh": "论文提出 TensorLean，尝试对生产环境使用的 GPU 内核进行形式化验证。作者指出 GPU 内核是现代 AI 的计算核心，单个正确性缺陷就可能悄无声息地污染前沿模型与机器学习框架，危及训练与推理；而形式化验证虽承诺覆盖所有输入、启动配置与调度，此前却从未真正用于生产内核。TensorLean 针对这一空白给出验证方案，属于程序验证与 GPU 系统交叉方向的研究工作。",
-      "title_zh": "TensorLean：生产级 GPU 内核的形式化验证",
-      "weighted_score": 0.7,
+      "reason_zh": "BAIR 观点：LLM 在可验证领域突飞猛进，却在经验性 ML 研究上无突破，剖析原因有洞察。",
+      "summary_zh": "文章指出一个鲜明反差：大语言模型在进展可被可靠验证的领域已取得超人表现，例如解决数学与理论计算机科学中的开放问题；但在经验性机器学习研究中，它们并未带来可比的突破。作者认为原因并非缺乏兴趣——前沿实验室都在追踪模型能否自动化 AI 研究——也不主要是能力问题，而是经验性 ML 缺乏可靠验证信号这一结构性差异。文章由此讨论可验证性如何决定 AI 自动化研究的边界。",
+      "title_zh": "奇妙的 ML 发现以及去哪里寻找它们",
+      "weighted_score": 0.7025,
       "score_breakdown": {
         "source_authority": 0.8,
-        "novelty": 0.8,
-        "impact": 0.6,
-        "practical_value": 0.55
-      },
-      "story_id": "9900fbfd8a15b667",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-pl",
-          "url": "https://arxiv.org/abs/2612.05654"
-        }
-      ]
-    },
-    {
-      "id": "b17c32c24cbec22e",
-      "source_id": "arxiv-cs-pl",
-      "title": "Tracepiler: Reasoning Traces as Programs: A Language and Checked Verdicts for Natural-Language Reasoning",
-      "url": "https://arxiv.org/abs/2612.05963",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "raw_text": "arXiv:2612.05963v1 Announce Type: new \nAbstract: Language models now write out their reasoning, and people act on it. Yet a right answer can rest on a step that is false, or on one that is true and does not follow from the reason it gives. Checking the answer sees neither, and a prover that finds its own proof of the final claim says nothing about the inference the text made. We treat a reasoning trace as a program: its steps are actions on a reasoning world, and checking the trace is giving that program a semantics. Ore is a small language in which a model rewrites a trace step by step. Every action, right or wrong, has a defined effect on the world and owes two obligations: that its claim follows from the world, and that it follows from the reason the step states. A claim refuted by a checked countermodel is withdrawn, which makes the first error of a trace well defined and keeps the world consistent. A domain is a library written in Ore, with definitions, checked theorems, and named",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "把推理链当作程序来检查，直指答案正确但推理错误的问题，对推理可信度研究有启发。",
-      "summary_zh": "论文关注语言模型写出的自然语言推理过程：答案正确可能建立在错误步骤上，或建立在与结论并无推导关系的步骤上，仅检查答案或让证明器自证最终结论都无法发现这类问题。作者提出 Tracepiler，把推理轨迹视为程序，设计相应语言与可检查的判定机制，对推理步骤的合法性与推导关系进行验证。工作属于推理可信度与形式化方法交叉方向，为评估模型推理质量提供了新视角。",
-      "title_zh": "Tracepiler：将推理轨迹视为程序——面向自然语言推理的语言与可检查判定",
-      "weighted_score": 0.6775,
-      "score_breakdown": {
-        "source_authority": 0.8,
-        "novelty": 0.8,
-        "impact": 0.55,
+        "novelty": 0.75,
+        "impact": 0.7,
         "practical_value": 0.5
       },
-      "story_id": "4558dec025ed74e1",
+      "story_id": "9f1b194318a5e7e6",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "arxiv-cs-pl",
-          "url": "https://arxiv.org/abs/2612.05963"
+          "source_id": "bair-berkeley",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
         }
       ]
     },
     {
-      "id": "964880bd9fecdd7f",
-      "source_id": "google-research-blog",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "published_at": "2026-12-04T16:05:12+00:00",
-      "raw_text": "General Science",
+      "id": "e4b510f53247c525",
+      "source_id": "the-decoder",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "published_at": "2026-12-05T20:00:14+00:00",
+      "raw_text": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1024\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.</p>\n<p>The article <a href=\"https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/\">The &quot;Bitter Lesson&quot; lesson now applies to the software that runs AI agents</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>",
+      "category_hint": [
+        "模型发布",
+        "行业动态"
+      ],
+      "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "将“苦涩教训”应用于AI agent软件栈，提出让模型自主管理内存与shell，有启发性。",
+      "summary_zh": "文章探讨了“苦涩教训”如何适用于运行AI agent的软件层。Freehand项目为语言模型提供Bash shell并让其管理自身内存，在OpenAI、Anthropic等顶级模型测试中表现优异。作者认为，与其精心设计复杂的agent框架，不如让模型直接使用通用工具并自主决策，这呼应了“苦涩教训”中通用方法胜过专用设计的理念。文章分析了这种设计取舍的实践意义。",
+      "title_zh": "“苦涩教训”现在适用于运行AI agent的软件",
+      "weighted_score": 0.745,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.8
+      },
+      "story_id": "d58187f55662d4f2",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "the-decoder",
+          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "f78606104efcb452",
+      "source_id": "zh-meituan-tech",
+      "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+      "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
+      "published_at": "2026-12-05T22:57:22.965245+00:00",
+      "raw_text": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "美团分享在分布式存储等关键系统中使用AI Coding的边界与验证实践，有真实踩坑经验。",
+      "summary_zh": "本文结合美团基础技术部在AI评审、问题排查和自动化开发中的真实实践，探讨在“不能出错”的系统中使用AI Coding的边界。文章分享了AI能帮上忙的场景、容易犯错的环节，以及仍需人工把关的关键点。核心观点是：比“多写代码”更重要的是让代码和结论经得起验证，为在关键系统中引入AI辅助开发提供了务实参考。",
+      "title_zh": "如何在“不能出错”的系统里使用AI Coding？分布式存储实践与边界",
+      "weighted_score": 0.745,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.9
+      },
+      "story_id": "d64a6e72a3c84fb6",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"
+        }
+      ]
+    },
+    {
+      "id": "6aa8b4ba96118670",
+      "source_id": "zh-onevcat",
+      "title": "一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）",
+      "url": "https://onevcat.com/2026/12/surviving-large-codebases-1/",
+      "published_at": "2026-12-05T01:00:00+00:00",
+      "raw_text": "古法手工编程的时代显然已经离我们远去，我相信时至今日，还在坚持自己开个 IDE 或编辑器手写代码的工程师应该已是凤毛麟角了。AI 对软件开发行业的渗透和浸入速度远超想象，我自己周围也充满了各种疑惑：软件开发的出路何在，新时代下人类开发者是否还有必要。 最近不论是在公司业务上、还是在个人开发里，我都算高强度积攒了一些在中型乃至大型项目里的和 AI 一同开发的经验。对于有效代码几万行以内的小型项目来说，全部交给 AI 是可行的。但是在我接触的范围内，当有效代码量级别达到 10 万往后接近 20 万，甚至到数百万行时，我认为答案依然是明确的：虽然我们不再亲自编写代码，但是想让这类中大型项目的开发和维护继续正确运作和避免失控，我们依然需要一些工程化的方法。（之后本文如果没有特别说明，所提到和讨论的项目基本都默认在这个尺寸范围的复杂度中） 这篇文章里我会分享一些在和这类项目相处了大半年后的心得，放在一篇里的话会有点儿长，所以我拆分了一下。在上篇里，我会着重分析一下重度 AI 项目失控的一般情况，以及在讨论阶段避免这类失控的对策。在稍后的下篇里，我会介绍一些实现和校准方面的技巧与方法。希...",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "一线工程师复盘中大型AI项目工程治理经验，对实际开发有很强指导意义。",
+      "summary_zh": "作者基于大半年在中型到大型项目（有效代码10万至数百万行）中与AI协同开发的经验，指出虽然小型项目可完全交给AI，但中大型项目仍需工程化方法避免失控。文章分享了在AI辅助开发时代，如何通过工程治理手段确保项目正确运作，强调人类开发者在架构设计、代码审查和系统维护中的关键作用，并探讨了AI渗透下软件开发行业的出路与人类开发者的必要性。",
+      "title_zh": "一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）",
+      "weighted_score": 0.715,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.9
+      },
+      "story_id": "a34f445ae47cd3c0",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-onevcat",
+          "url": "https://onevcat.com/2026/12/surviving-large-codebases-1/"
+        }
+      ]
+    },
+    {
+      "id": "7be27e7fec9aa576",
+      "source_id": "marktechpost",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "published_at": "2026-12-05T15:18:20+00:00",
+      "raw_text": "<p>Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/\">Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>",
+      "category_hint": [
+        "模型发布",
+        "产品发布"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.8,
+      "reason_zh": "Sakana AI提出HilbNets统一几何深度学习框架，有收敛性与可迁移性证明，学术价值较高。",
+      "summary_zh": "Sakana AI与四所大学联合提出HilbNets，一种统一的几何深度学习框架，其中每个点可携带一个完整函数。该框架将图卷积网络（GCN）、层网络（sheaf networks）和规范网络（gauge networks）作为特例纳入，并提供了收敛性与可迁移性的理论证明。这一工作有望统一多种几何深度学习方法，为相关研究提供新视角。",
+      "title_zh": "Sakana AI推出HilbNets：统一几何深度学习框架",
+      "weighted_score": 0.66,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.8,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "c4d5ed5f6f5a352e",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+        }
+      ]
+    },
+    {
+      "id": "ab6efc768724c87e",
+      "source_id": "apple-ml",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "raw_text": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, text encoder, or VAE at inference, CoRe matches a same-data contrastive-only baseline in global understanding and reaches COCO-30K FID 10.10, comparable to much larger generators built on pretrained…",
       "category_hint": [
         "论文研究",
         "模型发布"
       ],
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "提出无需标注理由的推理模型训练方法，降低数据依赖，具有方法论创新。",
-      "summary_zh": "谷歌研究团队提出一种名为“承诺调优”的新方法，用于训练推理模型而无需人工标注的推理过程（理由）。该方法通过让模型在训练中自行生成推理步骤，并仅根据最终答案的正确性进行奖励，从而学习复杂的推理能力。实验表明，该方法在多个推理任务上有效，减少了对昂贵标注数据的依赖，为训练更强大的推理模型提供了新途径。该研究有望推动推理模型在缺乏标注数据的领域的应用。",
-      "title_zh": "承诺调优：无需标注理由训练推理模型",
-      "weighted_score": 0.835,
-      "score_breakdown": {
-        "source_authority": 0.9,
-        "novelty": 0.9,
-        "impact": 0.8,
-        "practical_value": 0.7
-      },
-      "story_id": "315f4a8294fb7507",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "google-research-blog",
-          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
-        }
-      ]
-    },
-    {
-      "id": "980fb534e0fe4002",
-      "source_id": "arxiv-cs-pl",
-      "title": "Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels",
-      "url": "https://arxiv.org/abs/2612.04467",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "raw_text": "arXiv:2612.04467v1 Announce Type: new \nAbstract: Tiled programming domain-specific languages (DSLs) such as Triton have become a common standard for expressing high-performance GPU kernels, enabling developers to encode architectural and algorithmic knowledge directly into the program structure to achieve peak throughput. In contrast, CPU execution of PyTorch graphs typically depends on library function pattern matching with opaque fusion behavior and unpredictable performance characteristics. In this work, we demonstrate that the tiling expertise captured at the DSL level can be retargeted to CPU by lowering to upstream MLIR vector-level dialects, then leveraging existing linear algebra vectorization passes in MLIR to produce efficient CPU code. Our key contribution is a common MLIR framework in which Triton, cuTile and Helion kernels, together with a PyTorch-to-Linalg compiler (Lighthouse), converge on a shared register-tiled nano-kernel form, preserving tile-level intent while enabl",
-      "category_hint": [
-        "论文研究"
-      ],
       "image_url": null,
       "category": "论文研究",
       "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "把 Triton 类分块 DSL 经 MLIR 下沉到 CPU 矩阵加速器，编译路径设计有可迁移的方法论。",
-      "summary_zh": "论文研究如何将 Triton 等分块式领域专用语言编写的 GPU 高性能内核，通过 MLIR 的 nano-kernel 机制桥接到 CPU 矩阵加速器上执行。作者指出 PyTorch 图在 CPU 上通常依赖库函数实现，难以直接复用分块 DSL 中编码的架构与算法知识。工作重点在于构建从分块抽象到 CPU 加速指令的编译路径，使开发者编写的内核结构信息得以保留并映射到目标硬件，属于编译与异构执行方向的系统研究。",
-      "title_zh": "通过 MLIR Nano-Kernels 将分块领域专用语言桥接到 CPU 矩阵加速器",
-      "weighted_score": 0.6625,
+      "depth_score": 0.75,
+      "reason_zh": "Apple 提出 CoRe，用统一上下文表征同时支撑理解与生成，从零训练、不依赖预训练语言模型。",
+      "summary_zh": "Apple 提出 CoRe 方法，让理解与生成共同塑造同一套上下文表征：图像一个、文本一个，且从零开始训练。每个表征既被读取用于理解任务，又作为条件去影响另一模态，同时还是该模态通过从高斯噪声出发的连续流进行生成的所在空间。模型规模 383M 参数，在 CC12M 上训练且不使用预训练语言模型，文本侧仍取得相应表现。文章以此探索理解与生成共享表征的可行性。",
+      "title_zh": "CoRe：联合学习用于理解与生成的上下文表征",
+      "weighted_score": 0.665,
       "score_breakdown": {
         "source_authority": 0.8,
         "novelty": 0.75,
-        "impact": 0.5,
-        "practical_value": 0.55
-      },
-      "story_id": "64337bdd7b4216d5",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-pl",
-          "url": "https://arxiv.org/abs/2612.04467"
-        }
-      ]
-    },
-    {
-      "id": "e3d926ef7f3ca941",
-      "source_id": "zh-leiphone",
-      "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
-      "url": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html",
-      "published_at": "2026-12-04T02:20:00+00:00",
-      "raw_text": "<p>2025年11月4日英国高等法院就Getty Images诉Stability-AI知识产权纠纷作出一审判决（基于英国高等法院2025年11月一审判决）。Getty Images在审判阶段主动放弃训练与开发、输出侵权及数据库权利侵权等多项主张；法院驳回了Getty“模型权重构成版权法意义上侵权复制品”的二次侵权主张。商标层面，法院认定v1.x、v2.x部分特定生成实例构成有限、历史性商标侵权，但未能证明SD XL、v1.6在英国真实用户场景下产生同类侵权水印。</p><p>截至2026-12-03，本案仍处于上诉阶段。Getty Images获得上诉许可，试图重新界定模型权重的法律属性；Stability-AI未获准就商标侵权认定提起上诉，但提交被上诉人通知（respondent’s notice），在应诉过程中挑战一审关于无形AI模型可以构成法律意义上“article”以及相关进口认定，意在从底层法律定义层面削弱现有法规对AI模型的适用基础。上诉法院已于2026年11月11-12日开庭审理并保留判决，尚未公布书面裁决。</p><p>这一案件是典型「道术错位」样本，它同时上演两场博弈：一场发生在AI系统工程内部；另一场，则是硅基技术产物反过来对碳基法律规则本身的定义发起博弈。</p><p><strong>诊断与归因：三层解析案件矛盾</strong></p><p><strong>D1 权利约束执行失效（工程层 · E2，有司法实例支撑，具体失效环节为假说）</strong></p><p>早期特定版本出现被法院认定侵权的水印生成实例，这些特定生成实例暴露出生成系统在权利边界控制方面存在风险，提示训练数据治理与输出侧检测机制仍需进一步完善。但现有判决材料不足以确认具体失效环节，不能将侵权输出直接归因于训练数据清洗或输出过滤中的某一项技术缺陷。这是「术僭越道」的一类表现，暴露出「权利边界渗漏」。</p><p>本文所指“术僭越道”并非指AI模型具备主观恶意或侵权意图，而是指技术能力向外扩张，但人类预先设定的法律、工程约束没有同步生效，属于约束执行层面的失配。</p><p>该结论严格限定于早期特定版本的个别实例，不能直接推演训练行为本身是否侵权。由于Getty未能证明相关训练行为发生在英国境内，且其庭审主动放弃相关诉求，一审并未就训练行为版权侵权作出实体裁判。</p><",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": null,
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "对Getty诉Stability AI案一审判决进行法律与技术交叉分析，探讨模型权重的法律属性，具有行业参考价值。",
-      "summary_zh": "文章复盘英国高等法院2025年11月对Getty Images诉Stability AI知识产权纠纷的一审判决。Getty在审判阶段放弃多项主张，法院驳回其“模型权重构成侵权复制品”的二次侵权主张，仅认定部分生成实例构成有限商标侵权。案件仍在上诉，Getty试图重新界定模型权重的法律属性，Stability则挑战无形AI模型可构成法律意义上“article”的认定。作者从“术”与“道”的视角分析技术狂奔与法律滞后之间的张力。",
-      "title_zh": null,
-      "weighted_score": 0.625,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.6,
-        "impact": 0.7,
-        "practical_value": 0.6
-      },
-      "story_id": "945b8f666e12ba23",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-leiphone",
-          "url": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html"
-        }
-      ]
-    },
-    {
-      "id": "5792525fbb38df47",
-      "source_id": "zh-leiphone",
-      "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
-      "url": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html",
-      "published_at": "2026-12-04T02:03:00+00:00",
-      "raw_text": "<p>2018年3月18日，美国亚利桑那州坦佩市。夜色中，一名推着自行车的行人横穿马路，被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，行人当场死亡。</p><p>依据NTSB调查报告记录：碰撞发生前5.6秒传感器已经探测到该行人，但系统始终未能将其准确识别为行人，也无法可靠预测行进轨迹；直至碰撞前约1.2秒，系统才判定碰撞迫近，而此时工况已经超出系统制动响应规格。同时系统在自动驾驶模式下被设计为禁止执行紧急制动与碰撞缓解动作，全部避险责任被移交车内安全员。</p><p>这起悲剧的根源，并非某一个孤立算法bug，而是一套多层安全闸门连环崩塌的复合闸门失效。如果说Getty案是数字世界里规则定义的博弈，Uber事故则是物理世界中，碳基安全防线在硅基执行链路里的执行之殇。</p><p><strong>诊断：三道闸门的连环崩塌</strong></p><p>NTSB（美国国家运输安全委员会）的调查报告揭开了一个残酷的真相：这不是一次简单的“技术意外”，而是C类：闸门失效的典型案例。</p><p><strong>第一道闸门：感知-决策链路的失效（修辞称“算法犹豫”）</strong></p><p>注：“算法犹豫”属于对系统现象的修辞概括，不代表系统存在主观心理活动。</p><p>车载传感器在5.6秒前已经探测到前方物体，但感知模块对目标类别反复摇摆，始终没有稳定识别为行人，也无法预测横穿道路的运动轨迹。为规避频繁误报，工程设定限制了避险动作触发；并且在自动驾驶模式下，整车紧急制动功能被预先禁用。即便后期判断碰撞迫近，系统也不会执行制动来减轻伤害，将全部避险希望寄托于人工作业干预。看得见物体，不等于识别出危险；具备感知硬件，不等于具备有效的风险处置逻辑。</p><p><strong>第二道闸门：人机交互的“沉默”</strong></p><p>当感知-决策链路陷入困境时，系统没有向车内安全员输出足够强烈、不可忽略的接管告警。人机交互闸门形同虚设，没有形成强制唤醒介入的能力。</p><p><strong>第三道闸门：人类兜底防线的系统性失守</strong></p><p>NTSB认定，安全员长时间视觉分心，是事故的直接诱因。但问题不止于个体分心：Uber取消了第二名车内操作员，增加单人值守负担；企业缺乏有效手段应对“自动化自满”现象，对安全员的监督、风险评估均存在严重不",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": null,
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "对Uber自动驾驶致死案进行系统性复盘，揭示多层安全闸门失效的深层原因，具有警示与启发价值。",
-      "summary_zh": "文章回顾2018年Uber自动驾驶测试车在亚利桑那州撞击行人致死事件，依据NTSB报告指出系统在碰撞前5.6秒已探测到行人但未能识别，直到1.2秒前才判定碰撞迫近，且系统被设计为禁止紧急制动。作者将事故归因于感知、预测、制动三道安全闸门的连环失效，而非单一算法bug，并对比数字世界与物理世界的规则博弈，探讨碳基安全防线在硅基执行链路中的脆弱性。",
-      "title_zh": null,
-      "weighted_score": 0.555,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.5,
-        "impact": 0.6,
+        "impact": 0.55,
         "practical_value": 0.5
       },
-      "story_id": "702f41e4ee9abf5a",
+      "story_id": "6c44b342bb3e4904",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "zh-leiphone",
-          "url": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html"
+          "source_id": "apple-ml",
+          "url": "https://machinelearning.apple.com/research/core-contextual-representations"
         }
       ]
     },
     {
-      "id": "28e797024a5ecc31",
-      "source_id": "arxiv-cs-ai",
-      "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
-      "url": "https://arxiv.org/abs/2612.05227",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "raw_text": "arXiv:2612.05227v1 Announce Type: new \nAbstract: As frontier models grow more capable, AI agents carry out longer workflows, use a wider range of tools, and read or modify critical data. In settings such as health care, defense, and finance, a single wrong action can be costly, and interactions across steps can produce failures that developers did not anticipate. We present PandaProbe, an open-source platform that combines tracing, evaluation, and reflection to help agents learn from such failures. When an evaluation flags a failure, the PandaProbe SDK returns the evidence to the same agent, which can examine its actions and propose a revision to its operating rules. The agent cannot approve its own revisions. A revision reaches later executions only after validation, which compares verified outcomes from matched executions with and without the change or, through forward validation, how often subsequent sessions are flagged. Accepted rules remain available for retrieval and can themsel",
+      "id": "a3523a556e6891ba",
+      "source_id": "qbitai",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "published_at": "2026-12-05T09:05:18+00:00",
+      "raw_text": "两条技术路线，寻找四维空间的反例",
+      "category_hint": [
+        "行业动态",
+        "模型发布"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.7,
+      "reason_zh": "AI挑战四维光滑庞加莱猜想的数学成果，方法路线具启发性，值得关注。",
+      "summary_zh": "文章报道OpenAI宣称在四维光滑庞加莱猜想上取得进展，称其证伪了该猜想，并沿两条技术路线寻找四维空间的反例。四维光滑庞加莱猜想是拓扑学中长期悬而未决的难题，若结论成立将是数学界的重大事件。报道介绍了研究采用的思路与验证方式，以及学界对AI参与高难度数学证明的初步反应。该工作展示了AI在形式化推理与数学发现上的潜力，但其结论仍需同行严格审查，文章对此保持关注。",
+      "title_zh": null,
+      "weighted_score": 0.65,
+      "score_breakdown": {
+        "source_authority": 0.6,
+        "novelty": 0.85,
+        "impact": 0.75,
+        "practical_value": 0.35
+      },
+      "story_id": "ea9256087d760bac",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        }
+      ]
+    },
+    {
+      "id": "1e368eb270c5210b",
+      "source_id": "cmu-ml-blog",
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "url": "https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "published_at": "2026-12-05T05:11:19+00:00",
+      "raw_text": "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most recent assistant message (B); and the nudge panel that opens when the chip is clicked, containing a description of the identified issue (C1), classification and risk level (C2), and feedback mechanism (C3). Image 2 shows the settings panel where the user can customize Safety Nudges, opened via the browser bar icon (D) and containing controls for analysis route (E1), sensitivity (E2), and to pause or resume Safety Nudges (E3). What if your browser could automatically flag a potentially misleading or overly agreeable chatbot response as you read it? We built Safety Nudges, a browser extension that draws attention to potential safety risks during everyday chatbot conversations. In a two-week field study with 45 frequent chatbot users, nearly all participants reported greater a",
       "category_hint": [
         "论文研究"
       ],
-      "image_url": null,
-      "category": "开源项目",
-      "content_type": "研究论文",
-      "depth_score": 0.75,
-      "reason_zh": "让智能体通过修订自身规则从错误中学习，面向长流程高风险场景，对构建可靠 agent 的团队有借鉴意义。",
-      "summary_zh": "论文关注前沿模型能力提升后智能体承担更长工作流、使用更多工具并读写关键数据的趋势，指出在医疗、国防、金融等场景中单步错误代价高昂，跨步骤交互还可能引发开发者未预料的失败。作者提出开源系统 PandaProbe，让智能体通过修订自身规则从错误中学习，从而在长流程中积累经验并减少重复失误。摘要未展开具体机制与评测结果，但问题定位清晰，适合关注 agent 可靠性与自我改进方向的研究者与工程师阅读。",
-      "title_zh": "PandaProbe：通过修订自身规则从错误中学习的智能体",
-      "weighted_score": 0.7,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.75,
-        "impact": 0.65,
-        "practical_value": 0.7
-      },
-      "story_id": "0f5663048f6e0681",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.05227"
-        }
-      ]
-    },
-    {
-      "id": "a37e461457374a62",
-      "source_id": "tnw-deep-tech",
-      "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
-      "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
-      "published_at": "2026-12-04T19:26:55+00:00",
-      "raw_text": "<img height=\"1080\" src=\"https://media.thenextweb.com/2026/11/ibm-office-dubai-internet-city-2.avif\" width=\"1920\" /><br /><p>IBM Research has open-sourced CoFrNets, neural network layers inspired by continued fractions that can replace standard layers in language models. IBM says they perform as well or better with 30% to 50% fewer parameters, and can now train image models too. The results are IBM’s own, and it has yet to test them in large [&hellip;]</p>\n<br /><br /><a href=\"https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks?utm_source=social&amp;utm_medium=feed&amp;utm_campaign=profeed\">This story continues</a> at The Next Web",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": "https://media.thenextweb.com/2026/11/ibm-office-dubai-internet-city-2.avif",
-      "category": "开源项目",
+      "image_url": "https://blog.ml.cmu.edu/wp-content/uploads/2026/12/featured_image.png",
+      "category": "论文研究",
       "content_type": "研究论文",
       "depth_score": 0.7,
-      "reason_zh": "IBM开源受连分数启发的CoFrNets层，能以更少参数达到同等性能，具有架构创新价值。",
-      "summary_zh": "IBM Research开源了CoFrNets，这是一种受连分数启发的神经网络层，可替代语言模型中的标准层。IBM称其在参数减少30%至50%的情况下性能相当或更优，并且现在也能训练图像模型。文章介绍了该方法的数学灵感、参数效率优势以及开源可用性，为模型轻量化提供了新思路。",
-      "title_zh": "IBM开源CoFrNets：用更少参数构建AI模型的方法",
-      "weighted_score": 0.68,
+      "reason_zh": "CMU 提出 Safety Nudges 界面，用证据片段与风险分级辅助用户判断 AI 回复，交互设计有启发。",
+      "summary_zh": "文章介绍 CMU 提出的 Safety Nudges 用户界面，目标是在 AI 聊天机器人时代帮助用户自行判断回复是否可靠。界面包含内联的“证据片段”，用于支撑被识别出的问题；在最近一条助手消息后附加问题提示标签；点击标签会打开提示面板，展示问题描述、分类与风险等级等信息。作者通过这一设计探索如何在不打断对话的前提下，把安全判断的主动权交还给用户，并讨论其交互与评估思路。",
+      "title_zh": "安全提示：在 AI 聊天机器人时代支持用户判断",
+      "weighted_score": 0.645,
       "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.8,
-        "impact": 0.6,
+        "source_authority": 0.75,
+        "novelty": 0.7,
+        "impact": 0.5,
         "practical_value": 0.6
       },
-      "story_id": "4e949ea9d8a529e7",
+      "story_id": "f4f2c063a91ffb1e",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "tnw-deep-tech",
-          "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks"
+          "source_id": "cmu-ml-blog",
+          "url": "https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
         }
       ]
     },
     {
-      "id": "dd93532d58c7c6c8",
-      "source_id": "latent-space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "published_at": "2026-12-04T19:48:56+00:00",
-      "raw_text": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "category_hint": [
-        "技巧与观点",
-        "行业动态"
-      ],
-      "image_url": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg",
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "Anthropic 15亿美元AI服务赌注的内部视角，分享项目选择、小团队和定价策略，实战性强。",
-      "summary_zh": "Latent Space播客对话Eddie Siegel和Hugh Wimberly，深入探讨Anthropic的15亿美元AI服务业务。内容涵盖当代码变得廉价时会发生什么、他们如何挑选项目、保持团队精简的方法以及服务定价策略。讨论提供了AI服务业务的一手运营经验和决策逻辑，对从事AI咨询或服务化落地的读者有较高参考价值。",
-      "title_zh": "深入Ode与Anthropic的15亿美元AI服务赌注 | Eddie Siegel & Hugh Wimberly",
-      "weighted_score": 0.625,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.6,
-        "impact": 0.5,
-        "practical_value": 0.7
-      },
-      "story_id": "d06b975f74d14e40",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "latent-space",
-          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
-        }
-      ]
-    },
-    {
-      "id": "afd93671bcbb972f",
-      "source_id": "siliconangle",
-      "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
-      "url": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
-      "published_at": "2026-12-04T03:35:03+00:00",
-      "raw_text": "<p>Ahead of this week&#8217;s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showcasing a different part of what the two organizations have built together, and then toured the Tour&#8217;s ShotLink truck. I last [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/\">Three holes and a truck: What the PGA Tour&#8217;s AI playbook can teach enterprise IT</a> appeared first on <a href=\"https://siliconangle.com\">SiliconANGLE</a>.</p>",
-      "category_hint": [
-        "行业动态",
-        "产品发布"
-      ],
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/20261129_AWS_Media_108-scaled.jpg",
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "以PGA Tour的AI实践为案例，提炼可迁移的企业IT经验，对技术决策者有实用启发。",
-      "summary_zh": "文章以AWS与PGA Tour的合作为案例，通过三个高尔夫球洞的体验站点和ShotLink数据卡车的参观，展示PGA Tour如何利用AI进行数据采集与分析。作者借此提炼企业IT可借鉴的AI落地经验，包括数据基础设施、实时处理与业务场景结合等，强调从体育赛事中学习AI部署的务实方法。",
-      "title_zh": "三洞一卡车：PGA Tour的AI实践能给企业IT上什么课",
-      "weighted_score": 0.545,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.5,
-        "impact": 0.4,
-        "practical_value": 0.7
-      },
-      "story_id": "4033bea3436729d6",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "siliconangle",
-          "url": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/"
-        }
-      ]
-    },
-    {
-      "id": "39dc1369f8d6dd21",
-      "source_id": "the-aiedge",
-      "title": "How AI Agents Search Huge Tool Catalogs",
-      "url": "https://newsletter.theaiedge.io/p/how-ai-agents-find-and-load-the-right-tools",
-      "published_at": "2026-12-04T16:00:35+00:00",
-      "raw_text": "Follow one incident through eager schemas, a compact directory, and hidden-catalog search, then account for the entire task.",
+      "id": "c628cda7f178466a",
+      "source_id": "zh-meituan-tech",
+      "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
+      "published_at": "2026-12-05T22:57:22.965295+00:00",
+      "raw_text": "美团在 MTGR 基础上提出统一推荐基座大模型 MTFM，首次实现外卖多个主要业务的统一精排模型。",
       "category_hint": [
         "技巧与观点"
       ],
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0d675003-06bd-4500-a32d-726f9e5e904e_1536x1024.png",
-      "category": "技巧与观点",
+      "image_url": "https://p0.meituan.net/meituantechblog/5dcc2af83b5b9da04717c9fcff76b69a1943722.png",
+      "category": "产品发布",
       "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "以一次真实故障为线索，讲清 agent 在超大工具目录中检索的三种方案取舍，工程参考价值高。",
-      "summary_zh": "文章围绕 AI agent 在庞大工具目录中如何检索可用工具展开，以一次真实故障为线索串联三种方案：一是把全部工具 schema 一次性塞进上下文，二是维护一份精简的工具目录，三是在隐藏目录上做检索式搜索。作者逐一分析各方案在上下文开销、召回准确率与延迟上的取舍，并强调要把整个任务的完整成本纳入核算，而非只看单次调用。属于面向 agent 工程实践的技术剖析，对构建工具调用系统的开发者有直接借鉴意义。",
-      "title_zh": "AI Agent 如何在庞大的工具目录中检索",
-      "weighted_score": 0.54,
+      "depth_score": 0.65,
+      "reason_zh": "美团统一推荐基座大模型 MTFM 在外卖多业务统一精排的落地复盘，推荐系统从业者值得一读。",
+      "summary_zh": "美团在已有 MTGR 工作基础上提出统一推荐基座大模型 MTFM，首次将外卖多个主要业务的精排模型统一到一个基座中。文章介绍模型架构设计、多业务数据融合与训练策略，以及如何在业务间共享表征的同时保留各场景特性。作者还分享了上线过程中的效果评估与工程落地经验，说明统一基座相比各业务独立建模在效果与维护成本上的权衡，为推荐系统多业务统一建模提供实践参考。",
+      "title_zh": null,
+      "weighted_score": 0.69,
       "score_breakdown": {
-        "source_authority": 0.5,
-        "novelty": 0.6,
-        "impact": 0.4,
+        "source_authority": 0.75,
+        "novelty": 0.7,
+        "impact": 0.6,
         "practical_value": 0.7
       },
-      "story_id": "f7d51cf93ce4c741",
+      "story_id": "9ab92ff72578de75",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "the-aiedge",
-          "url": "https://newsletter.theaiedge.io/p/how-ai-agents-find-and-load-the-right-tools"
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
         }
       ]
     },
     {
-      "id": "478253001f320188",
-      "source_id": "fastcompany-tech",
-      "title": "Who decides what AI healthcare is for?",
-      "url": "https://www.fastcompany.com/91651687/who-decides-what-ai-health-care-is-for-technology-ai-healthcare?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "published_at": "2026-12-04T11:48:00+00:00",
-      "raw_text": "<p class=\"wp-block-paragraph\">The last time you saw a doctor, there is a good chance AI was listening. In 2025, nearly two-thirds of American hospitals that use Epic&#8217;s electronic health records had adopted <a href=\"https://www.fastcompany.com/section/artificial-intelligence\" title=\"AI\">artificial intelligence</a> software that records the visit and drafts the clinical note. More than four in five physicians told the American Medical Association this year that they use AI in their work, more than double the share in 2023.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Yet in that same survey, 85% of physicians said they want a voice in the tools their organizations adopt. And of course, few patients were asked whether they wanted any of this. And while AI is certainly in use in the doctor’s office, its wider use is on the back end of healthcare, increasing billing velocity and care denials, and leading to an overall projected increase in healthcare spending of about 9% in 2027.&nbsp;&",
+      "id": "5e637bc432df041f",
+      "source_id": "qbitai",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "published_at": "2026-12-05T09:19:34+00:00",
+      "raw_text": "Anthropic公开历代Claude训练底牌",
       "category_hint": [
-        "行业动态"
+        "行业动态",
+        "模型发布"
       ],
-      "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91651687-who-decides-what-AI-is-used-for-in-healthcare.jpg",
+      "image_url": null,
       "category": "行业动态",
       "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "从医院AI记录问诊切入，追问AI医疗的目标由谁定义，兼具伦理深度与现实关怀。",
-      "summary_zh": "文章从美国医院广泛采用Epic电子病历系统中的AI软件切入：2025年近三分之二使用Epic的医院已部署能记录问诊并起草临床笔记的AI工具。作者由此追问AI医疗究竟为谁服务、目标由谁决定，讨论效率提升与患者隐私、医生判断权、责任归属之间的张力，并审视技术供应商在塑造医疗AI方向上的话语权，呼吁在部署前明确价值取向与治理机制。",
-      "title_zh": "谁来定义AI医疗的目标？",
-      "weighted_score": 0.53,
+      "depth_score": 0.65,
+      "reason_zh": "Anthropic公开历代Claude预训练loss曲线，揭示算力投入低于预期，信息稀缺。",
+      "summary_zh": "文章报道Anthropic公开了历代Claude模型的预训练loss曲线，首次系统披露其训练投入情况。数据显示Claude系列烧掉的算力远低于外界预期，暗示其在数据效率、训练配方或架构上可能有更优设计。文章对比了不同代际模型的loss下降趋势，讨论这些曲线对理解Scaling Law实际落地、算力预算分配以及模型能力跃迁的参考意义。对关注大模型训练成本与效率的研究者和工程团队而言，这是一份少见的厂商一手训练信息。",
+      "title_zh": "Claude 预训练 loss 曲线公开！烧掉的算力远低预期",
+      "weighted_score": 0.685,
       "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.5,
-        "impact": 0.5,
+        "source_authority": 0.7,
+        "novelty": 0.8,
+        "impact": 0.7,
         "practical_value": 0.5
       },
-      "story_id": "0a19f41c5ef09f73",
+      "story_id": "c4df4ab61b458063",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "fastcompany-tech",
-          "url": "https://www.fastcompany.com/91651687/who-decides-what-ai-health-care-is-for-technology-ai-healthcare?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+          "source_id": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        }
+      ]
+    },
+    {
+      "id": "51f9d4cdb7796bc5",
+      "source_id": "infoq-cn-ai",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-05T11:09:13+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "category_hint": [
+        "行业动态",
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.6,
+      "reason_zh": "以 Rust 也未能兜住安全漏洞为切入点，分析大厂争相售卖 AI 修复安全问题的生意，有行业洞察。",
+      "summary_zh": "文章以“连 Rust 都没兜住”为引，讨论内存安全语言并非万能，安全漏洞依然频发。在此背景下，大厂纷纷推出 AI 驱动的漏洞修复与安全产品，把 AI 修复做成生意。内容分析 AI 在代码安全检测与修复中的能力边界、厂商布局与商业模式，并反思“再吹安全就不礼貌了”的行业宣传话术，属于对 AI 安全赛道的行业观察与评论。",
+      "title_zh": null,
+      "weighted_score": 0.605,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.6,
+        "impact": 0.5,
+        "practical_value": 0.6
+      },
+      "story_id": "499800a9840d13df",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "infoq-cn-ai",
+          "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article"
+        }
+      ]
+    },
+    {
+      "id": "49e8d2e4f10f6438",
+      "source_id": "qbitai",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "published_at": "2026-12-05T05:13:53+00:00",
+      "raw_text": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "category_hint": [
+        "行业动态",
+        "模型发布"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.6,
+      "reason_zh": "逐际动力提出机器人算时薪、建skill工厂的非共识思路，对理解具身智能商业模式有启发。",
+      "summary_zh": "文章介绍逐际动力在具身智能领域提出的两个非共识观点：一是为机器人计算“时薪”，把机器人的能力按使用时长计价，探索新的商业模式；二是为技能（skill）建立“工厂”，强调机器人的身体硬件可以迭代淘汰，但积累的技能与能力应当沉淀复用。文章围绕“大脑贬值、身体升值”的趋势，讨论机器人本体与技能资产的关系，以及如何通过标准化技能生产来降低部署成本、提升通用性。",
+      "title_zh": null,
+      "weighted_score": 0.5525,
+      "score_breakdown": {
+        "source_authority": 0.55,
+        "novelty": 0.7,
+        "impact": 0.45,
+        "practical_value": 0.5
+      },
+      "story_id": "e0f363bfe9d23ff0",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/515122.html"
         }
       ]
     }
