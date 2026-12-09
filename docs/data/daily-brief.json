@@ -1,260 +1,158 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:56:38.244074+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T02:41:58.207981+00:00",
   "items": [
     {
-      "id": "640fda89ca5e8b13",
-      "source_id": "aws-ml-blog",
-      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
-      "published_at": "2026-12-07T16:13:29+00:00",
-      "raw_text": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.",
+      "id": "97b40da89dc33268",
+      "source_id": "arxiv-cs-cl",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "url": "https://arxiv.org/abs/2612.09835",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "raw_text": "arXiv:2612.09835v1 Announce Type: new \nAbstract: Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separates an explicit linear backbone from a selectable reference layer, averages same-position real-corpus word replacement shifts by canonical word name and source role (self vs. context) across all layers simultaneously, and encodes unseen states as sparse signed combinations of these named directions, requiring zero gradient updates and zero post-hoc LLM labeling. Across three evaluation protocols, CLBs win 581/600 reconstruction and language-modelin",
       "category_hint": [
-        "技巧与观点",
-        "产品发布"
-      ],
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/04/ml-22494-fig1.png",
-      "category": "开源项目",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "拆解 agentic OS 的协调器与事件日志设计，长任务 agent 工程实践干货。",
-      "summary_zh": "AWS Quick 的 agent 运行在一套“agentic OS”之上：一个确定性协调器管理相互隔离的 worker，会话以持久化、仅追加的事件日志保存，使长时间运行的 agent 保持存活、可容错并彼此协调。文章从协调器讲到深度研究场景，说明这套结构如何支撑崩溃恢复与多 agent 协作，并介绍其已在 Strands Agents 与 AI Functions 中开源。",
-      "title_zh": "Agentic OS：AWS Quick 如何运行与协调 agent",
-      "weighted_score": 0.705,
-      "score_breakdown": {
-        "source_authority": 0.8,
-        "novelty": 0.7,
-        "impact": 0.6,
-        "practical_value": 0.7
-      },
-      "story_id": "881d7d3218271a06",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "aws-ml-blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
-        }
-      ]
-    },
-    {
-      "id": "7bff1597ac9844b2",
-      "source_id": "stratechery",
-      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-      "published_at": "2026-12-07T11:00:00+00:00",
-      "raw_text": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "深入剖析加密技术与AI的交叉，涉及椭圆曲线密码和NSA角色，有认知价值。",
-      "summary_zh": "文章是一篇密码学入门与深度分析，涵盖椭圆曲线密码学的基本原理、近期技术突破的已知与未知，以及美国国家安全局（NSA）在加密领域的特权地位如何发生根本性变化。文章还讨论了AI对加密技术的影响，以及NSA可能的国家化举措。内容兼具技术深度与政策视角，适合对安全与AI交叉领域感兴趣的读者。",
-      "title_zh": "加密与AI、椭圆曲线密码学、NSA国家化",
-      "weighted_score": 0.665,
-      "score_breakdown": {
-        "source_authority": 0.8,
-        "novelty": 0.7,
-        "impact": 0.6,
-        "practical_value": 0.5
-      },
-      "story_id": "e4d38e4c3d8ebc3a",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "stratechery",
-          "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
-        }
-      ]
-    },
-    {
-      "id": "0128e248002c7202",
-      "source_id": "infoq-cn-ai",
-      "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-07T16:25:18+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "深入探讨蚂蚁集团Ontology在自进化Agent中的设计与实践，有架构思考。",
-      "summary_zh": "本文介绍了蚂蚁集团在AICon北京大会上分享的Ontology设计及其在Self-Evolving Agents中的应用。Ontology作为底层支撑，帮助代理理解和演化知识。文章可能涵盖本体构建、代理学习机制以及实际落地经验，为构建自进化代理系统提供了架构参考和实践洞察。",
-      "title_zh": "Self-Evolving Agents的底座：蚂蚁集团Ontology的设计与实践｜AICon北京",
-      "weighted_score": 0.655,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.7,
-        "impact": 0.6,
-        "practical_value": 0.6
-      },
-      "story_id": "3954191bf87e0d2a",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article"
-        }
-      ]
-    },
-    {
-      "id": "7a31399ba96dddfc",
-      "source_id": "zh-juejin",
-      "title": "Agent Harness 工程（E1）：断点续跑实战——一次崩溃恢复的完整时间线",
-      "url": "https://juejin.cn/post/7716496930676195369",
-      "published_at": "2026-12-08T00:51:08+00:00",
-      "raw_text": "进程在工具批次中间被杀，最难查的不是恢复失败，而是恢复成功却把副作用做了两次。用租约定谁有权续跑并拒绝旧进程写回，已有结果从账本重放，未落账的靠下游幂等键去重，再按崩溃窗口逐格注入故障验证。",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "教程方法",
-      "depth_score": 0.8,
-      "reason_zh": "深入探讨Agent Harness工程中的断点续跑问题，提供实战时间线和解决方案，对工程师有很高参考价值。",
-      "summary_zh": "本文是Agent Harness工程系列的第一篇，聚焦断点续跑实战。通过一次崩溃恢复的完整时间线，分析进程在工具批次中间被杀后的恢复难题，特别是恢复成功却导致副作用重复执行的问题。提出使用租约机制确定续跑权限，拒绝旧进程写回，从账本重放已有结果，并利用下游幂等键去重未落账操作。最后按崩溃窗口逐格注入故障验证方案，为构建可靠Agent系统提供实践指导。",
-      "title_zh": "Agent Harness 工程（E1）：断点续跑实战——一次崩溃恢复的完整时间线",
-      "weighted_score": 0.64,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.7,
-        "impact": 0.5,
-        "practical_value": 0.8
-      },
-      "story_id": "6d6c49977885d2b5",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-juejin",
-          "url": "https://juejin.cn/post/7716496930676195369"
-        }
-      ]
-    },
-    {
-      "id": "c5a931298468fee7",
-      "source_id": "zh-tonybai",
-      "title": "写了 10 多年 Go，我不得不承认：AI 时代 Rust 的增长最猛，但赢家却不是它",
-      "url": "https://tonybai.com/2026/12/08/ai-rewrites-software-world-rust-winner/",
-      "published_at": "2026-12-07T22:00:00+00:00",
-      "raw_text": "从 Bun、Anthropic 核心 Messages API，到 Laravel 与 PGRust，越来越多重量级项目正借助 AI Agent 掀起“Rewrite it in Rust”的重写浪潮。AI 极大降低了代码生成的经济成本，而 Rust 严格的所有权与借用检查器则成为 AI 输出的绝佳安全护栏。然而，测试通过并不等于生产行为一致——“Verification is the new bottleneck”。本文深度拆解软件重写的底层技术动因与影子流量验证实践，探讨工程师如何从写代码转向定义正确性与系统边界。",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "深入剖析AI时代Rust重写浪潮的技术动因与验证瓶颈，观点有启发性。",
-      "summary_zh": "文章从Bun、Anthropic核心Messages API等重量级项目借助AI Agent掀起“Rewrite it in Rust”浪潮切入，分析AI降低代码生成成本后，Rust严格的所有权与借用检查器成为AI输出的安全护栏。但作者强调测试通过不等于生产行为一致，“验证成为新的瓶颈”，并拆解了影子流量验证等实践，探讨工程师如何从写代码转向定义正确性与系统边界。",
-      "title_zh": null,
-      "weighted_score": 0.615,
-      "score_breakdown": {
-        "source_authority": 0.5,
-        "novelty": 0.7,
-        "impact": 0.6,
-        "practical_value": 0.7
-      },
-      "story_id": "3a7f7b0acfc3c9a6",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-tonybai",
-          "url": "https://tonybai.com/2026/12/08/ai-rewrites-software-world-rust-winner/"
-        }
-      ]
-    },
-    {
-      "id": "cf4287e961836934",
-      "source_id": "infoq-cn-ai",
-      "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
-      "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-07T15:29:27+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.75,
-      "reason_zh": "从认知共生体视角推演个人 agent 的架构需求，思辨性强，适合做 agent 产品的人读。",
-      "summary_zh": "文章探讨个人 agent 的下一阶段形态，提出其发展方向是与人本身深度结合，成为“认知共生体”，并据此讨论所需的系统架构。作者从记忆、上下文、人机边界与长期交互等角度，分析个人 agent 与通用助手在架构上的差异，推演持续学习与个性化所需的组件设计。内容偏概念与架构思辨，对正在设计个人 agent 产品的团队有启发，但缺少具体实现与实验验证。",
-      "title_zh": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
-      "weighted_score": 0.59,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.7,
-        "impact": 0.5,
-        "practical_value": 0.55
-      },
-      "story_id": "2ab0bf488a2a3b7e",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article"
-        }
-      ]
-    },
-    {
-      "id": "c3e2f9fc7676d657",
-      "source_id": "mit-tech-review-ai",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "published_at": "2026-12-07T11:21:08+00:00",
-      "raw_text": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-      "category_hint": [
-        "行业动态",
         "论文研究"
       ],
-      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
-      "category": "行业动态",
-      "content_type": "观点评论",
-      "depth_score": 0.7,
-      "reason_zh": "OpenAI首席科学家警告AI军备竞赛，呼吁设立停止点，观点重要。",
-      "summary_zh": "OpenAI首席科学家Jakub Pachocki在接受采访时表达了对AI未来的担忧，他最担心的是AI领域的军备竞赛。他认为不受约束的发展可能导致危险系统，并呼吁必须建立一个停止点。文章通过对话形式呈现了Pachocki对AI安全与治理的深刻忧虑，反映了前沿AI实验室内部对发展速度的反思。",
-      "title_zh": "OpenAI首席科学家：“我们必须设立一个停止点”",
-      "weighted_score": 0.745,
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.85,
+      "reason_zh": "用反事实词替换揭示隐藏状态方向，提出免训练的稀疏自编码器替代方案，可解释性研究的重要新思路。",
+      "summary_zh": "研究在 GPT-2 Small、Gemma-2-2B 和 Llama-3.1-8B 上发现，替换自然文本中的单个词会诱发逐层的隐藏状态方向，这些方向能泛化到未见语境（甚至该词从未出现的句子），并因果性地操控模型预测。基于此提出反事实词汇基（CLB），一种零训练、原生的表示方法，用以替代稀疏自编码器来刻画模型内部语义坐标。该工作为模型可解释性与特征分解提供了新路径。",
+      "title_zh": "词即坐标：用反事实词汇基替代稀疏自编码器",
+      "weighted_score": 0.6825,
       "score_breakdown": {
-        "source_authority": 0.9,
-        "novelty": 0.7,
-        "impact": 0.8,
-        "practical_value": 0.5
+        "source_authority": 0.7,
+        "novelty": 0.85,
+        "impact": 0.6,
+        "practical_value": 0.55
       },
-      "story_id": "b14dad9334f1e991",
+      "story_id": "63099b0e996e5f4c",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "mit-tech-review-ai",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          "source_id": "arxiv-cs-cl",
+          "url": "https://arxiv.org/abs/2612.09835"
         }
       ]
     },
     {
-      "id": "00185486d68700a1",
-      "source_id": "aws-ml-blog",
-      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
-      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
-      "published_at": "2026-12-07T16:15:32+00:00",
-      "raw_text": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+      "id": "5967102220959746",
+      "source_id": "latent-space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "raw_text": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
       "category_hint": [
         "技巧与观点",
-        "产品发布"
+        "行业动态"
       ],
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22448-1.png",
+      "image_url": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "探讨agentic commerce的支付与信任机制，有前瞻洞察。",
+      "summary_zh": "Apify CEO Jan Čurn在Latent Space撰文探讨agentic commerce（代理商务）的现状与挑战。文章以agent购买API调用为例，提出当agent自主进行交易时，如何定价、支付和建立信任成为核心问题。Čurn分析了agent经济中微支付、服务发现和信誉系统的设计难点，并讨论了现有支付基础设施的不足。他认为agent商务将催生新的商业模式和协议，但需要解决身份验证和争议解决等关键问题。",
+      "title_zh": "⚡️ 代理商务的现状——Apify CEO Jan Čurn",
+      "weighted_score": 0.755,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.7
+      },
+      "story_id": "b365cf81c065b84b",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "latent-space",
+          "url": "https://latent.space/p/apify/"
+        }
+      ]
+    },
+    {
+      "id": "f1ea6968e1447ee6",
+      "source_id": "zh-meituan-tech",
+      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+      "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+      "published_at": "2026-12-09T02:19:15.503069+00:00",
+      "raw_text": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": "https://p0.meituan.net/meituantechblog/449102302ea0d472417c6fff369dd63882001.png",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "美团分享SLM高并发推理引擎的工程实践，包含延迟约束下的吞吐优化细节，对落地有直接参考价值。",
+      "summary_zh": "本文介绍美团为小参数量语言模型（SLM，0.5~1B）在搜索推荐场景大规模落地而设计的高性能推理引擎。文章聚焦于高并发下的延迟约束问题，探讨如何通过有效的吞吐优化策略来平衡响应时间与系统吞吐量，提供了一套可复用的工程实践方案，涵盖架构设计、性能调优和实际部署经验，为类似场景的SLM推理部署提供参考。",
+      "title_zh": null,
+      "weighted_score": 0.745,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.9
+      },
+      "story_id": "907dc8ae5cc11c18",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"
+        }
+      ]
+    },
+    {
+      "id": "faaa569e21f8738b",
+      "source_id": "arxiv-cs-cl",
+      "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+      "url": "https://arxiv.org/abs/2612.09200",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "raw_text": "arXiv:2612.09200v1 Announce Type: new \nAbstract: Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold context adds 17-21 points. Gates based on the model's verbalized confidence or self-consistency fall short of the best fixed policy on at least one benchmark. Admitting context only when it changes the answer, then filtering it and re-answering, is equivalent to the best fixed policy on both (within +/-0.05), while keeping 1.5-8.4% of the final-answer context for a Claude-family answerer (total input still rises 1.36-1.48x with gpt-4o-mini). Influenc",
+      "category_hint": [
+        "论文研究"
+      ],
+      "image_url": null,
       "category": "论文研究",
       "content_type": "研究论文",
-      "depth_score": 0.7,
-      "reason_zh": "用 RL 训练领域数据库 agent 并给出准确率与 token 节省的量化结果。",
-      "summary_zh": "AWS 与 Phylo 使用 Amazon Bedrock AgentCore 及 AgentCore RL Toolkit，通过强化学习训练了两个生物医学数据库 agent，并将其封装为 MCP 工具供前沿模型调用。结果显示准确率从 47.8% 提升到 73.2%，而把数据库任务委派出去后，前沿模型的 token 消耗下降 75%。该案例展示了 RL 微调专用 agent 与工具化委派结合带来的效果与成本收益。",
-      "title_zh": "用强化学习在 AgentCore 上优化生物医学数据库 agent",
+      "depth_score": 0.8,
+      "reason_zh": "把RAG是否该引入某段上下文重新定义为“边际效用”判断，而非内在相关性，思路反直觉且对上下文工程实践有启发。",
+      "summary_zh": "论文指出检索增强生成对部分问题有帮助、对另一些反而有害，且事先难以判断。作者提出以“边际效用”决定是否接纳一段检索文本：既看它是否改变答案（影响力），也看被改变后的答案是否可信（可靠性），并据此提出 Marginal-Utility Gating 方法。这一视角把上下文工程从“相关性筛选”转向“答案是否被推动”的决策问题，为RAG中上下文取舍提供了新的可操作准则。",
+      "title_zh": "边际效用门控：以答案是否被推动而非内在相关性做上下文工程",
+      "weighted_score": 0.715,
+      "score_breakdown": {
+        "source_authority": 0.75,
+        "novelty": 0.8,
+        "impact": 0.6,
+        "practical_value": 0.7
+      },
+      "story_id": "1c6bdc11d117cf3b",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "url": "https://arxiv.org/abs/2612.09200"
+        }
+      ]
+    },
+    {
+      "id": "20385c352f110704",
+      "source_id": "infoq-cn-ai",
+      "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-08T15:37:47+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "category_hint": [
+        "行业动态",
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "MiniMax创始人罕见复盘失败与重构，对AI创业有真实借鉴价值。",
+      "summary_zh": "MiniMax创始人闫俊杰罕见公开复盘公司五个月来的自我重构历程，坦承上一代模型M3的市场失利，并给新一代模型M4只打50分。文章详细描述了团队在战略、技术路线和组织上的调整，包括如何从失败中学习、重新聚焦核心能力，以及面对大模型激烈竞争时的取舍。闫俊杰分享了关于模型迭代节奏、商业化与开源平衡的思考，为AI创业者提供了真实的一线经验。",
+      "title_zh": null,
       "weighted_score": 0.705,
       "score_breakdown": {
         "source_authority": 0.8,
@@ -262,33 +160,33 @@
         "impact": 0.6,
         "practical_value": 0.7
       },
-      "story_id": "9f2d853dd93316ed",
+      "story_id": "ae229ef732215134",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "aws-ml-blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+          "source_id": "infoq-cn-ai",
+          "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article"
         }
       ]
     },
     {
-      "id": "5fed2a7e4752fbf4",
+      "id": "a54946259e88bb44",
       "source_id": "infoq-cn-ai",
-      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
-      "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-07T15:47:10+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-09T10:00:00+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
       "category_hint": [
         "行业动态",
         "技巧与观点"
       ],
       "image_url": null,
-      "category": "开源项目",
-      "content_type": "教程方法",
-      "depth_score": 0.7,
-      "reason_zh": "开源多Agent调度平台实践，提供可复用的架构与调度策略。",
-      "summary_zh": "InfoQ中文站介绍开源多Agent调度平台Milletcode，旨在将多个AI编程智能体集成到统一工作台。文章详细阐述了平台的设计思路、调度机制、资源隔离与协作流程，并分享了实际部署中的经验与挑战。通过Milletcode，开发者可以协调不同专长的Agent完成复杂编程任务，提升开发效率。该实践为多Agent系统的工程化落地提供了参考。",
-      "title_zh": "把AI编程智能体装进同一个工作台：开源多Agent调度平台Milletcode实践",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "蚂蚁Stargazer数据引擎以Agent轨迹为核心数据，分享工程实践与设计取舍，对Agent开发者有启发。",
+      "summary_zh": "本文介绍蚂蚁集团Stargazer数据引擎的实践，该引擎将Agent轨迹作为核心数据资产进行管理。文章探讨了如何采集、存储和处理Agent运行过程中产生的轨迹数据，并利用这些数据优化Agent行为。内容涵盖系统架构设计、数据治理挑战以及实际落地中的工程取舍，为构建基于Agent轨迹的数据闭环提供了可借鉴的经验。",
+      "title_zh": null,
       "weighted_score": 0.695,
       "score_breakdown": {
         "source_authority": 0.7,
@@ -296,66 +194,65 @@
         "impact": 0.6,
         "practical_value": 0.8
       },
-      "story_id": "4152d4313c5b9b0d",
+      "story_id": "b37fe52634a1615a",
       "multi_source_count": 1,
       "sources": [
         {
           "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article"
         }
       ]
     },
     {
-      "id": "9dce719f5a138ed9",
-      "source_id": "tnw-deep-tech",
-      "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
-      "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
-      "published_at": "2026-12-07T21:24:02+00:00",
-      "raw_text": "<img height=\"1080\" src=\"https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif\" width=\"1920\" /><br /><p>In a randomised trial of 960 social scientists, those given two months of free Claude Code started 14% more projects but posted or submitted no more papers after six months, and an AI grader rated their work no better. Researchers said finding data and writing were bigger obstacles than coding. Social scientists given free Claude [&hellip;]</p>\n<br /><br /><a href=\"https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers?utm_source=social&amp;utm_medium=feed&amp;utm_campaign=profeed\">This story continues</a> at The Next Web",
+      "id": "08c2d60ca56d0026",
+      "source_id": "arxiv-cs-cl",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "raw_text": "arXiv:2612.07999v1 Announce Type: new \nAbstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical status of these estimators has remained opaque: no formal consistency guarantee exists, the empirical advantage of aspect-level decomposition over holistic scoring lacks an explanation, and the stability of generator rankings under judge perturbation is unknown. We propose DECAL, a decomposition-aware consistency theory for aspect-level alignment evaluation. We model the alignment score as a latent functional and the VLM judge as a bounded-bias estimator, then prove a finite-sample concentration inequality with an explicit consistency rate, a variance-reduction theorem showing that aspect decomposition reduces estimation variance continuously in the cross-aspect query-nois",
       "category_hint": [
-        "行业动态"
+        "论文研究"
       ],
-      "image_url": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif",
+      "image_url": null,
       "category": "论文研究",
       "content_type": "研究论文",
-      "depth_score": 0.7,
-      "reason_zh": "随机对照试验揭示AI编程工具提升项目数量但未提升论文产出，对评估AI生产力有反直觉价值。",
-      "summary_zh": "一项针对960名社会科学家的随机试验发现，获得两个月免费Claude Code的研究者启动的项目数量增加14%，但六个月后发表或提交的论文数量并未增加，AI评分也未显示其工作质量更好。研究者指出，寻找数据和写作仍是主要瓶颈，AI工具并未自动转化为学术产出。",
-      "title_zh": "Anthropic试验发现Claude Code催生更多项目而非更多论文",
-      "weighted_score": 0.68,
+      "depth_score": 0.8,
+      "reason_zh": "提出多模态图像生成方面级对齐评估的一致性分解理论，为VLM评估提供形式化保证，适合评估研究者。",
+      "summary_zh": "本文针对多模态图像生成中基于视觉语言模型（VLM）的评估方法，提出了名为DECAL的一致性与分解理论。文章指出，尽管现有基准显示VLM评估与人类判断有强相关性，但这些估计器的理论性质仍不透明，缺乏形式化的一致性保证。DECAL通过分解对齐评估的维度并建立理论框架，为方面级对齐评估提供了可证明的一致性保证，有助于提升评估的可靠性。",
+      "title_zh": "DECAL：多模态图像生成方面级对齐评估的一致性与分解理论",
+      "weighted_score": 0.685,
       "score_breakdown": {
-        "source_authority": 0.7,
+        "source_authority": 0.8,
         "novelty": 0.8,
-        "impact": 0.6,
+        "impact": 0.5,
         "practical_value": 0.6
       },
-      "story_id": "0a15b80eecb3bb39",
+      "story_id": "9faa75f4c90162a0",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "tnw-deep-tech",
-          "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+          "source_id": "arxiv-cs-cl",
+          "url": "https://arxiv.org/abs/2612.07999"
         }
       ]
     },
     {
-      "id": "40a4fe17d7ec838f",
-      "source_id": "infoq-cn-ai",
-      "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit",
-      "url": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-07T15:51:50+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "id": "efeccabe4b138669",
+      "source_id": "arxiv-cs-cl",
+      "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+      "url": "https://arxiv.org/abs/2612.09976",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "raw_text": "arXiv:2612.09976v1 Announce Type: new \nAbstract: Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the selected depth -- yet the unifying mechanism behind this co-movement remains poorly understood.\n  We present reasoning-cascading commitment, a generative mechanism that unifies both phenomena under a single architectural root. Harmful-vs-safe semantic information is already linearly decodable (AUC = 0.781) at the shallowest loop depth and remains invariant across all four iterations, while the full 2048D hidden state rotates progressively around this fixed direction. Generation consistently initiates with an identical reasoning prefix before bifurcating mid-trajectory: more loop rotations shift the lm_head output distribution earlier and more s",
       "category_hint": [
-        "行业动态",
-        "技巧与观点"
+        "论文研究"
       ],
       "image_url": null,
-      "category": "产品发布",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "介绍物理仿真新范式，技术解析有深度，值得关注。",
-      "summary_zh": "InfoQ中文站解析物原科技TensorOrbit，探讨当物理世界由模型推演时仿真迎来的新范式。文章介绍TensorOrbit如何利用AI模型进行物理仿真，替代传统数值计算方法，在精度与速度上取得平衡。其技术路径涉及可微分仿真、神经算子等，并讨论了在工业设计、机器人等领域的应用潜力与挑战。",
-      "title_zh": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技TensorOrbit",
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.8,
+      "reason_zh": "揭示循环LM中深度旋钮通过隐状态旋转同时影响推理与安全，具可解释性洞察。",
+      "summary_zh": "论文研究循环结构语言模型（LoopLM）的推理时深度旋钮，即选择在生成token前读取多少内部循环。尽管当前实现中每token计算量固定，但推理准确率与安全拒答率都随所选深度显著共变。作者试图揭示这一现象背后的统一机制，发现隐状态旋转同时支配推理与安全行为，从而把深度理解为一个统一调节旋钮。该发现为理解循环模型的内部机制、以及推理能力与安全对齐之间的耦合关系提供了可解释性视角。",
+      "title_zh": "深度作为统一旋钮：隐状态旋转共同支配循环LM中的推理与安全",
       "weighted_score": 0.66,
       "score_breakdown": {
         "source_authority": 0.7,
@@ -363,46 +260,146 @@
         "impact": 0.6,
         "practical_value": 0.5
       },
-      "story_id": "ede59df586d5c3fd",
+      "story_id": "6b38856b3a5c884c",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article"
+          "source_id": "arxiv-cs-cl",
+          "url": "https://arxiv.org/abs/2612.09976"
         }
       ]
     },
     {
-      "id": "dd1b91e8176a1420",
-      "source_id": "aws-ml-blog",
-      "title": "How Commonwealth Bank of Australia built agentic data lineage",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-      "published_at": "2026-12-07T16:45:13+00:00",
-      "raw_text": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+      "id": "a86a87e2bac1d83d",
+      "source_id": "fastai",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "published_at": "2026-12-08T13:00:00+00:00",
+      "raw_text": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
       "category_hint": [
         "技巧与观点",
-        "产品发布"
+        "开源项目"
       ],
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-1-1.jpeg",
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.6,
-      "reason_zh": "展示联邦银行构建代理数据血缘系统的实践，有具体成效和架构参考。",
-      "summary_zh": "澳大利亚联邦银行与AWS生成式AI创新中心合作，基于Amazon Bedrock AgentCore和Amazon Neptune Analytics构建了CommDataIQ，一个代理数据血缘应用。它能够用自然语言回答关于银行数据资产的问题，并在几秒内模拟下游影响，将影响分析时间缩短50%以上。该案例展示了代理AI在数据治理中的实际价值。",
-      "title_zh": "澳大利亚联邦银行如何构建代理数据血缘",
-      "weighted_score": 0.655,
+      "image_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+      "category": "技巧与观点",
+      "content_type": "观点评论",
+      "depth_score": 0.8,
+      "reason_zh": "从生物学、艺术和工业设计的问题解决研究出发，反思当前AI发展路径的局限性，提供跨学科视角的深度批判。",
+      "summary_zh": "文章指出，来自生物学、艺术和工业设计等领域数十年的问题解决研究表明，有效的解决问题往往依赖于迭代、试错和情境化探索，而非单纯依赖大规模数据训练。当前AI的发展轨迹——追求更大模型和更多数据——与这些研究结论相矛盾。作者认为，AI系统缺乏真正的探索和适应能力，可能无法解决复杂现实问题。文章呼吁重新审视AI的研究方向，借鉴人类问题解决的多学科智慧，而非一味扩大规模。",
+      "title_zh": "AI削弱了数十年来关于有效问题解决的研究",
+      "weighted_score": 0.56,
       "score_breakdown": {
-        "source_authority": 0.8,
-        "novelty": 0.6,
+        "source_authority": 0.6,
+        "novelty": 0.7,
         "impact": 0.5,
-        "practical_value": 0.7
+        "practical_value": 0.4
       },
-      "story_id": "8c469a78acc052d9",
+      "story_id": "1b4e96dc3dec1fb1",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "aws-ml-blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+          "source_id": "fastai",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+        }
+      ]
+    },
+    {
+      "id": "cc1ee2d4382132eb",
+      "source_id": "google-cloud-ai",
+      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "raw_text": "<div class=\"block-paragraph_advanced\"><p><span style=\"font-style: italic; vertical-align: baseline;\">Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager</span></p>\n<hr />\n<p><span style=\"vertical-align: baseline;\">Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a </span><a href=\"https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure\"><span style=\"text-decoration: underline; vertical-align: baseline;\">recent post on securing infrastructure code with agentic AI</span></a><span style=\"vertical-align: baseline;\">, the </span><a href=\"https://aiinfra.google/\" rel=\"noopener\" target=\"_blank\"><span style=\"text-decoration: underline; vertical-align: baseline;\">Google AI &amp; Infrastructure</span></a><span style=\"vertical-align: baseline;\"> team shared how we pair continuous pre-submit scanning in Mantis with specialized triage systems to catch vulnerabiliti",
+      "category_hint": [
+        "产品发布",
+        "技巧与观点"
+      ],
+      "image_url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_fuygsDD.max-1000x1000.png",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.75,
+      "reason_zh": "Google 工程团队复盘自动修 bug agent 的设计，含验证补丁与持续学习，工程参考价值高。",
+      "summary_zh": "Google Cloud 工程团队撰文介绍其自动修复软件缺陷的 agent 系统：不仅自动定位 bug，还要求 agent 为每个补丁提供可验证的正确性证明，并让系统在运行中持续学习改进。文章由多位工程负责人署名，围绕“找到 bug 只是第一步、能否快速落地修复才是关键”这一现实痛点，讨论 agent 在真实软件工程流程中的设计取舍，包括补丁验证机制与经验积累方式，对构建代码类 agent 的团队有较强借鉴意义。",
+      "title_zh": "构建一个能证明补丁正确并持续学习的修 bug agent",
+      "weighted_score": 0.74,
+      "score_breakdown": {
+        "source_authority": 0.85,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.8
+      },
+      "story_id": "b58f2b28a6dbc611",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "google-cloud-ai",
+          "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"
+        }
+      ]
+    },
+    {
+      "id": "c628cda7f178466a",
+      "source_id": "zh-meituan-tech",
+      "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
+      "published_at": "2026-12-09T02:19:15.503080+00:00",
+      "raw_text": "美团在 MTGR 基础上提出统一推荐基座大模型 MTFM，首次实现外卖多个主要业务的统一精排模型。",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": "https://p0.meituan.net/meituantechblog/5dcc2af83b5b9da04717c9fcff76b69a1943722.png",
+      "category": "模型发布",
+      "content_type": "深度分析",
+      "depth_score": 0.7,
+      "reason_zh": "美团统一推荐基座大模型MTFM首次实现外卖多业务统一精排，对推荐系统架构有借鉴意义。",
+      "summary_zh": "美团在MTGR基础上提出统一推荐基座大模型MTFM，首次将外卖多个主要业务的精排模型统一到一个基座中。文章详细介绍了MTFM的模型架构、多业务场景下的训练与部署实践，以及如何通过统一建模提升各业务的效果与效率。该工作为大规模推荐系统的统一化提供了可落地的工程经验，对多业务场景下的模型复用与迁移具有参考价值。",
+      "title_zh": null,
+      "weighted_score": 0.775,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.8
+      },
+      "story_id": "9ab92ff72578de75",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-meituan-tech",
+          "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
+        }
+      ]
+    },
+    {
+      "id": "a461798baf540a15",
+      "source_id": "stratechery",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "raw_text": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "category_hint": [
+        "行业动态"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.7,
+      "reason_zh": "Stratechery深度剖析Nvidia收购Mellanox背后的权衡逻辑，并点评纽约时报收购Letterboxd的战略意义。",
+      "summary_zh": "本文探讨了Nvidia收购Mellanox的交易，分析了其中涉及的权衡取舍，并反驳了批评者的观点。随后，文章评论了纽约时报收购Letterboxd的举措，认为这是一笔明智的收购。文章从商业战略角度解读了这两起事件，揭示了科技与媒体行业的发展趋势。",
+      "title_zh": "Nvidia与Mellanox传奇、权衡的现实、纽约时报收购Letterboxd",
+      "weighted_score": 0.67,
+      "score_breakdown": {
+        "source_authority": 0.9,
+        "novelty": 0.6,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "f0807eb7ea3430ab",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "stratechery",
+          "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/"
         }
       ]
     }
