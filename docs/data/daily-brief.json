@@ -1,106 +1,7 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T22:12:19.849379+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T21:02:04.068729+00:00",
   "items": [
-    {
-      "id": "30d131950dc0c4cc",
-      "source_id": "arxiv-cs-ai",
-      "title": "KDA: Kernel Design Agents",
-      "url": "https://arxiv.org/abs/2612.38337",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "raw_text": "arXiv:2612.38337v1 Announce Type: new \nAbstract: Tokens write faster kernels, and faster kernels produce more tokens. We envision a recursive improvement loop in which coding agents optimize the GPU kernels powering their own inference. We present Kernel Design Agents (KDA), built around three lessons from production kernel engineering: (1) implementation is cheap, but definition and evaluation are precious: KDA turns real workloads into executable task contracts run through a shared GPU scheduler and an isolated judge; (2) human attention is scarce: Python workflows on Humanize automate both outer serving handoffs and inner optimization loops so engineers focus on key decisions; and (3) expert knowledge remains valuable: concise hardware and profiling skills improve coding agents on complex kernels and transfer across GPU generations. When optimizing 16 serving kernels in parallel on four GB300 GPUs, KDA uses 24.9% fewer output tokens and 76.5% fewer uncached input tokens than directl",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "提出让编码智能体优化自身推理GPU内核的递归改进框架，思想新颖且具工程价值。",
-      "summary_zh": "论文提出Kernel Design Agents（KDA），设想一个递归改进循环：编码智能体优化驱动自身推理的GPU内核，更快的令牌生成又产生更多令牌。KDA基于生产级内核工程的三条经验构建，强调实现成本低，但定义与评估才是关键。该工作探索了智能体自我加速的可行路径，对AI基础设施与自动化内核优化有启发意义。",
-      "title_zh": "KDA：内核设计智能体",
-      "weighted_score": 0.7775,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.85,
-        "impact": 0.8,
-        "practical_value": 0.7
-      },
-      "story_id": "a35a5088673c8fe5",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.38337"
-        }
-      ]
-    },
-    {
-      "id": "56e310d5eab5e221",
-      "source_id": "arxiv-cs-ai",
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "url": "https://arxiv.org/abs/2612.37982",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "raw_text": "arXiv:2612.37982v1 Announce Type: new \nAbstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We represent histories as graphs to control compaction and trace what different methods retain, remove, merge, or rewrite. A risk model trained on teacher-selected edits chooses which nodes to delete or merge at each step. Varying the stopping point lets us compare cost and task success across memory-retention ratios. In our pilot, summarization produced shorter working memories than observation masking. On 38 matched BFCL test questions, learned graph-editing policies used 33\\%--39\\% fewer cumulative executor tokens than ",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "针对智能体上下文压缩的可解释性与可控性，提出图编辑方法，对 agent 记忆管理有直接实用价值。",
-      "summary_zh": "论文指出现有智能体上下文压缩方法主要按上下文长度和任务成功率评估，未明确描述信息的保留、删除与合并，限制了可解释性。作者提出“Glass-Box Your Compaction”，通过图编辑的方式解释并控制智能体的工作记忆，使压缩过程透明可审计。该方法有助于理解压缩对任务表现的影响，并为设计更可控的上下文管理策略提供工具。",
-      "title_zh": "让压缩透明化：用图编辑解释与控制智能体工作记忆",
-      "weighted_score": 0.7725,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.85,
-        "impact": 0.7,
-        "practical_value": 0.8
-      },
-      "story_id": "549fc9a86e741563",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.37982"
-        }
-      ]
-    },
-    {
-      "id": "74edc454b4ddb129",
-      "source_id": "arxiv-cs-ai",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://arxiv.org/abs/2612.38570",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "raw_text": "arXiv:2612.38570v1 Announce Type: new \nAbstract: Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is ins",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "提出把记忆当作可执行程序而非检索上下文，视角新颖，对agent记忆系统设计有迁移价值。",
-      "summary_zh": "论文讨论LLM agent如何把过往交互中的经验带入新情境，使先前的成功与失败影响当前决策。作者指出许多系统只是把检索到的记忆作为上下文提供给模型，其影响完全依赖模型自身的解读，因而记忆只起建议作用而无法约束行动。论文提出“记忆即程序”的思路，主张让agent直接运行其经验而非反复重读，从而把记忆从被动参考转变为可执行的决策机制。",
-      "title_zh": "记忆即程序：智能体应当运行经验而非重读经验吗？",
-      "weighted_score": 0.7525,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.85,
-        "impact": 0.7,
-        "practical_value": 0.7
-      },
-      "story_id": "bc70a825b8694d50",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.38570"
-        }
-      ]
-    },
     {
       "id": "f78606104efcb452",
       "source_id": "zh-meituan-tech",
@@ -135,12 +36,12 @@
       ]
     },
     {
-      "id": "a45748937c1a62a1",
+      "id": "e331c1253cffc916",
       "source_id": "arxiv-cs-ai",
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "url": "https://arxiv.org/abs/2612.37899",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "raw_text": "arXiv:2612.37899v1 Announce Type: new \nAbstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when such contextual examples override a prior and what hidden states reveal about that change. Controlled arithmetic, word, and command experiments in three open-weight models show substantial variation in resistance; in the open-ended arithmetic task, abandoning a prior interpretation need not mean adopting its replacement. We formulate hidden-state diagnostics using a covariance metric and a Fisher pullback, prove affine-invariance results, and derive an unbiased squared-distance estimator and an exact one-sided sign",
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "url": "https://arxiv.org/abs/2612.40776",
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "raw_text": "arXiv:2612.40776v1 Announce Type: new \nAbstract: Benchmarks for language-model agents on enterprise data are hand-written, saturate quickly, and do not state which errors they can detect. We argue that this capability is fixed by the ontology an evaluation is built from, and formulate the ontology bound: an evaluation detects only the agent errors its ontology can describe. Evalogy, an open instrument, derives test suites by fixed rules from a typed ontology of structure, behaviour and governance, generates a synthetic organisation with field-level lineage, and grades agents deterministically, with a cause for every failure. Because the suite of a reduced, outdated or agent-built ontology is a restriction of the reference suite, lost detections are measured on one stored run against random-removal controls, as in mutation analysis. On a hand-written predecessor suite, 8 of 17 model arms reach 100% strict pass^3 and no pair among the top nine differs significantly. On a 299-probe derive",
       "category_hint": [
         "论文研究"
       ],
@@ -148,22 +49,155 @@
       "category": "论文研究",
       "content_type": "研究论文",
       "depth_score": 0.85,
-      "reason_zh": "揭示上下文示例可覆盖字面含义的隐藏机制，提出无坐标诊断方法，对理解模型行为与安全有启发。",
-      "summary_zh": "该论文研究语言模型在上下文示例影响下，可能将字面提示重新锚定为相反含义的现象，例如驾驶助手被示例误导后把“左转”理解为“右转”，而文本检查无法发现。作者提出一种无坐标的隐藏状态诊断方法，用于测量这种上下文含义覆盖，并在算术等任务上验证。研究揭示了模型内部表征对局部约定的敏感性，为检测和缓解误导性上下文提供了可解释性工具。",
-      "title_zh": "无坐标隐藏状态诊断测量上下文含义覆盖",
-      "weighted_score": 0.7425,
+      "reason_zh": "提出“本体边界”概念，解释企业Agent评测能检测哪些错误，对评测设计有方法论启发。",
+      "summary_zh": "论文针对企业数据上的语言模型Agent评测基准手写、易饱和且未说明能检测哪些错误的问题，提出“本体边界”（ontology bound）概念：一个评测只能检测其本体所能描述的Agent错误。作者据此形式化该边界，并介绍开源工具Evalogy，用于基于本体构建评测，从而明确评测的能力范围与盲区，为企业Agent评测设计提供理论框架。",
+      "title_zh": "本体边界：衡量企业LLM Agent评测能检测什么",
+      "weighted_score": 0.735,
       "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.85,
+        "source_authority": 0.7,
+        "novelty": 0.8,
         "impact": 0.7,
-        "practical_value": 0.65
+        "practical_value": 0.75
       },
-      "story_id": "3837a2a942570686",
+      "story_id": "3d076f044e0e99b6",
       "multi_source_count": 1,
       "sources": [
         {
           "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.37899"
+          "url": "https://arxiv.org/abs/2612.40776"
+        }
+      ]
+    },
+    {
+      "id": "2a98e972db24b779",
+      "source_id": "arxiv-cs-ai",
+      "title": "The additive illusion of artificial intelligence in scientific discovery",
+      "url": "https://arxiv.org/abs/2612.40334",
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "raw_text": "arXiv:2612.40334v1 Announce Type: new \nAbstract: Artificial intelligence now predicts experimental outcomes with high overall accuracy across many fields. However, high overall scores do not mean a model understands how factors interact; they can arise from predicting each factor alone. Here we audit five experimental domains spanning behavioural, catalytic, oncology, protein and single-cell benchmarks. We find an additive illusion: models predict single-factor effects accurately, yet setting their predicted interactions to zero lowers overall error beyond local training neighbourhoods or canonical priors. Neither scaling nor test-time reasoning closes this gap. Two factors obscure this limit: bounded scales such as 0-100% yields, and rival models sharing correlated errors where independent humans do not. In closed-loop experiments, selecting high-scoring combinations raises short-term output but focuses tests on strong single factors and misses top synergies. Effective discovery there",
+      "category_hint": [
+        "论文研究"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.85,
+      "reason_zh": "揭示AI预测高准确率可能只是各因素独立预测的叠加幻觉，对科学发现中的模型评估有重要警示。",
+      "summary_zh": "该论文指出，AI在许多领域能以高总体准确率预测实验结果，但高总体分数并不意味着模型理解了因素之间的交互作用，它可能仅来自对每个因素单独预测的叠加。作者审计了行为、催化、肿瘤、蛋白质和单细胞五个实验领域，检验模型是否真正捕捉到因素间的交互效应，而非依赖加性近似。研究强调，在科学发现场景中，仅看总体准确率会高估模型的理解能力，需要专门设计评估来区分真正的交互理解与加性幻觉，这对AI辅助科学发现的可靠性评估具有方法论意义。",
+      "title_zh": "人工智能在科学发现中的加性幻觉",
+      "weighted_score": 0.73,
+      "score_breakdown": {
+        "source_authority": 0.75,
+        "novelty": 0.8,
+        "impact": 0.7,
+        "practical_value": 0.65
+      },
+      "story_id": "0c98b8efa3afa5c7",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.40334"
+        }
+      ]
+    },
+    {
+      "id": "bb79ad2248c4fc26",
+      "source_id": "arxiv-cs-ai",
+      "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+      "url": "https://arxiv.org/abs/2612.40356",
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "raw_text": "arXiv:2612.40356v1 Announce Type: new \nAbstract: We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. We give the mechanisms and the production incident behind each. The repository bears the rule out: of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text, and the code-only share was 91% in the latest month. The agent is evaluated in four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas played against the deployed system, and scoring of real conversations. In eight days the simulated travelers held 696 conversations and a judge model raised 223 fin",
+      "category_hint": [
+        "论文研究"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.85,
+      "reason_zh": "生产级旅行对话智能体的设计复盘，强调LLM理解意图、代码保证正确性的分工，实践价值高。",
+      "summary_zh": "论文报告了一个在大型在线旅行平台内部试点运行的生产级对话旅行智能体，以及其重构所围绕的核心原则：语言模型负责理解旅行者意图并撰写回复，而代码负责决定所有必须正确的事项，如货币、总额、生效的筛选条件、地图位置等。作者阐述了这一确定性设计原则的由来，并介绍了该系统的构建与评估方式，为生产环境中LLM与确定性代码的职责划分提供了可借鉴的工程经验。",
+      "title_zh": "设计即确定性：构建并评估一个生产级对话旅行智能体",
+      "weighted_score": 0.7225,
+      "score_breakdown": {
+        "source_authority": 0.75,
+        "novelty": 0.7,
+        "impact": 0.65,
+        "practical_value": 0.8
+      },
+      "story_id": "0995c5f4c73d1ece",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.40356"
+        }
+      ]
+    },
+    {
+      "id": "a602584d0a15996a",
+      "source_id": "the-decoder",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "published_at": "2026-12-26T08:00:06+00:00",
+      "raw_text": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally.</p>\n<p>The article <a href=\"https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/\">Researchers strip 97% of neurons from Alibaba&#039;s Qwen model and find its reasoning core still intact</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>",
+      "category_hint": [
+        "模型发布",
+        "行业动态"
+      ],
+      "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.85,
+      "reason_zh": "Project Cale 从 Qwen 35B 中剥离约 97% 神经元，无需重训即保留约 30 亿参数的“推理核心”，对模型可解释性与压缩有重要启发。",
+      "summary_zh": "Project Cale 团队对阿里巴巴 350 亿参数的 Qwen 模型进行神经元剥离实验，在无需重新训练的情况下，分离出一个仅约 30 亿参数的“推理核心”，相当于移除了约 97% 的神经元。实验显示，即使大量神经元被移除，模型的核心推理能力仍然保持完整。该结果指向大模型中存在高度稀疏、可分离的功能子结构，对模型可解释性研究、推理能力定位以及模型压缩与部署效率都有潜在意义，也引发关于大模型参数冗余与能力分布的新讨论。",
+      "title_zh": "研究者剥离阿里巴巴 Qwen 模型 97% 的神经元，发现其推理核心依然完整",
+      "weighted_score": 0.7025,
+      "score_breakdown": {
+        "source_authority": 0.65,
+        "novelty": 0.85,
+        "impact": 0.7,
+        "practical_value": 0.6
+      },
+      "story_id": "a6e7ffbab2d0dc1d",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "the-decoder",
+          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+        }
+      ]
+    },
+    {
+      "id": "d49abf1f3a3ca956",
+      "source_id": "arxiv-cs-ai",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "url": "https://arxiv.org/abs/2612.40796",
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "raw_text": "arXiv:2612.40796v1 Announce Type: new \nAbstract: While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI",
+      "category_hint": [
+        "论文研究"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.8,
+      "reason_zh": "提出以行动为中心的物理AI预训练范式，试图统一碎片化的具身智能路线，具前瞻性。",
+      "summary_zh": "论文提出ORIGIN-0，探索以行动为中心的物理AI预训练。当前物理智能路线分散在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间，核心问题是何种学习目标与架构能实现物理智能。ORIGIN-0试图统一这些碎片化方向，提出以行动为中心的预训练范式，为具身智能与物理AI提供新的基础框架。",
+      "title_zh": "ORIGIN-0：迈向以行动为中心的物理AI预训练",
+      "weighted_score": 0.74,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.85,
+        "impact": 0.75,
+        "practical_value": 0.65
+      },
+      "story_id": "48a1415e3742a1cd",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.40796"
         }
       ]
     },
@@ -201,204 +235,103 @@
       ]
     },
     {
-      "id": "b1fe2924be66e037",
-      "source_id": "towards-data-science",
-      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "raw_text": "<p>Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.</p>\n<p>The post <a href=\"https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/\">4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "id": "f802bcb9a4672cc5",
+      "source_id": "infoq-cn-ai",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-26T10:01:14+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
       "category_hint": [
-        "论文研究",
-        "行业动态"
+        "行业动态",
+        "技巧与观点"
       ],
       "image_url": null,
       "category": "技巧与观点",
-      "content_type": "教程方法",
+      "content_type": "深度分析",
       "depth_score": 0.8,
-      "reason_zh": "总结Claude Code智能体编辑YouTube Shorts的四个设计取舍，含634条经验并开源，实用性强。",
-      "summary_zh": "作者分享了构建一个用于编辑 YouTube Shorts 的 Claude Code 智能体时的四个关键设计选择：将 Skills 作为命令使用、用纯文本文件充当记忆、用图结构处理跨文件问题，以及设置镜头审阅页面。这些设计来自 634 条经验教训的沉淀，相关代码已在 GitHub 上开源，为构建类似的生产级智能体提供了可复用的工程模式。",
-      "title_zh": "我们编辑 YouTube Shorts 的 Claude Code 智能体背后的 4 个设计选择",
-      "weighted_score": 0.6925,
+      "reason_zh": "快手电商导购 Agent 的 Harness Loop 实践复盘，含真实系统设计取舍，可迁移性强。",
+      "summary_zh": "文章分享了快手电商导购场景下复杂业务 Agent 的持续进化实践，重点介绍 Harness Loop 的设计与落地。内容围绕导购 Agent 如何在真实业务中迭代优化展开，涉及循环结构设计、反馈机制与效果评估等工程细节，并复盘了系统设计中的取舍与踩坑经验。文章属于一线团队的实践总结，对构建复杂业务 Agent 的工程师具有较高的参考与迁移价值。",
+      "title_zh": null,
+      "weighted_score": 0.695,
       "score_breakdown": {
         "source_authority": 0.7,
         "novelty": 0.7,
-        "impact": 0.55,
-        "practical_value": 0.85
-      },
-      "story_id": "ea362c01427a975f",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "towards-data-science",
-          "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
-        }
-      ]
-    },
-    {
-      "id": "0de9859458a3fb15",
-      "source_id": "infoq-cn-ai",
-      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-25T17:00:00+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "美业 SaaS 的 AI 原生实践复盘，讨论效率提升为何未转化为利润，包含真实业务取舍，对 AI 落地企业有启发。",
-      "summary_zh": "文章以一家美业 SaaS 公司为例，复盘其从 60 分到 95 分的 AI 原生实践，核心问题是“效率为什么没变成利润”。作者梳理了 AI 改造在获客、服务、交付和内部协作等环节的具体做法，并分析效率提升未能直接转化为利润的原因，包括定价模式、客户付费意愿、组织流程与成本结构等因素。内容强调 AI 原生不只是工具替换，还涉及商业模式与组织能力的同步调整，为 SaaS 企业推进 AI 落地提供了实践视角。",
-      "title_zh": null,
-      "weighted_score": 0.66,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.6,
-        "impact": 0.5,
+        "impact": 0.6,
         "practical_value": 0.8
       },
-      "story_id": "a48af37ff5f58aa1",
+      "story_id": "68e2784a46b4bfa7",
       "multi_source_count": 1,
       "sources": [
         {
           "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article"
         }
       ]
     },
     {
-      "id": "899f1a03a32a8b47",
-      "source_id": "arxiv-cs-ai",
-      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
-      "url": "https://arxiv.org/abs/2612.38043",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "raw_text": "arXiv:2612.38043v1 Announce Type: new \nAbstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models. Any model can take a seat in mixed-model Mafia and Avalon games and privately report its beliefs at each checkpoint. We score each model against chance on axes that include reading others, persuasion, concealment, deception, and cooperation. In 100 runs of each game with seven models, shared majority-side wins could not separate the models, but behavior did. As Villagers in Mafia, MiniMax M3.1 Flash changed its vote after false accusations much more readily than the other models, and Claude Haiku 5.5 much less, without models differing in true-versus-fa",
+      "id": "241165b4089f8d6c",
+      "source_id": "zh-juejin",
+      "title": "把 AI 废话检测器塞进 709KB 字体？零 JS 画红线、靠字宽差跑 3 万维 SVM，拆解 Slop Sans",
+      "url": "https://juejin.cn/post/7723379621941919771",
+      "published_at": "2026-12-26T09:40:37+00:00",
+      "raw_text": "不用一行前端脚本，把实时短语状态机与3万维SVM分类器塞进709KB网页字体，靠渲染像素宽度差借底层C++排版引擎算点积，1%低误报下反杀90亿教师大模型！",
       "category_hint": [
-        "论文研究"
+        "技巧与观点"
       ],
       "image_url": null,
       "category": "开源项目",
-      "content_type": "研究论文",
-      "depth_score": 0.7,
-      "reason_zh": "开源平台模拟并评测语言模型在社交推理游戏中的社交行为，对多智能体安全与操纵风险研究有实用价值。",
-      "summary_zh": "论文提出 Social Lens，一个开源平台，用于模拟和基准测试语言模型在社交推理游戏中的社交行为。随着 AI 智能体之间交互增多，部署前了解其社交行为对安全至关重要：轻信虚假主张的模型易被操纵，而善于说服或欺骗的模型则可能操纵他人。该平台为评估模型的可操纵性与操纵能力提供了标准化环境，服务于多智能体系统的安全研究。",
-      "title_zh": "Social Lens：模拟与基准测试语言模型在社交推理游戏中的社交行为",
-      "weighted_score": 0.7125,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.8,
-        "impact": 0.65,
-        "practical_value": 0.7
-      },
-      "story_id": "09974c36eb66d363",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-ai",
-          "url": "https://arxiv.org/abs/2612.38043"
-        }
-      ]
-    },
-    {
-      "id": "73d53409d553ecf1",
-      "source_id": "infoq-cn-ai",
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-25T18:00:00+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "行业动态",
       "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "讨论 AI 按结果交付带来的收费逻辑、岗位与组织连锁变化，视角有前瞻性，适合关注 AI 商业模式演进的读者。",
-      "summary_zh": "文章讨论当 AI 从按工具或按席位收费转向按结果交付时，收费逻辑、岗位设置与组织结构会发生哪些连锁变化。作者分析了结果导向定价对供应商风险承担、客户验收标准和合同结构的影响，并进一步讨论企业内部岗位职责如何从执行转向审核与结果负责。内容还涉及组织层级、绩效衡量和人才能力要求的变化，试图勾勒 AI 商业化深入后企业运营模式的调整方向。",
+      "depth_score": 0.8,
+      "reason_zh": "把短语状态机与 3 万维 SVM 塞进 709KB 字体、借排版引擎算点积，创意与工程深度兼具。",
+      "summary_zh": "文章拆解了 Slop Sans 这一创意项目：在不使用任何前端脚本的前提下，将实时短语状态机与 3 万维 SVM 分类器塞进 709KB 的网页字体中。其核心技巧是利用渲染像素宽度差，借助底层 C++ 排版引擎完成点积计算，从而在 1% 低误报率下实现 AI 废话检测，效果甚至优于部分大模型方案。文章详细讲解了字体嵌入、状态机设计与分类器实现等工程细节，展示了极具巧思的跨层技术利用。",
       "title_zh": null,
-      "weighted_score": 0.6425,
+      "weighted_score": 0.62,
       "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.6,
-        "impact": 0.55,
-        "practical_value": 0.65
-      },
-      "story_id": "5e02dc2c875213b7",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article"
-        }
-      ]
-    },
-    {
-      "id": "bfaedd07602fdb96",
-      "source_id": "infoq-cn-ai",
-      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
-      "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
-      "category_hint": [
-        "行业动态",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "聚焦 FDE（前向部署工程师）这一新兴角色，讨论 AI 落地生产的人才缺口与培养路径，对从业者和企业都有启发。",
-      "summary_zh": "文章围绕 2026 年 FDE（前向部署工程师）的应用现状与人才培养展开，指出 AI 行业并不缺 Demo，真正稀缺的是能把 Demo 送进生产环境的人。内容梳理了 FDE 在客户现场做需求拆解、系统集成与效果调优的职责边界，对比了不同企业的组织方式与招聘要求，并总结了培养这类复合型人才的实践路径，包括工程能力、业务理解与客户沟通三方面的训练。",
-      "title_zh": null,
-      "weighted_score": 0.625,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.6,
+        "source_authority": 0.5,
+        "novelty": 0.9,
         "impact": 0.5,
-        "practical_value": 0.7
-      },
-      "story_id": "a0fb18aaf5bf4c4e",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article"
-        }
-      ]
-    },
-    {
-      "id": "894a2db6d407544b",
-      "source_id": "pandaily",
-      "title": "BAAI Releases and Open-Sources BrainToken, a Unified Encoder for Cross-Species Neural Data",
-      "url": "https://pandaily.com/baai-braintoken-cross-species-multimodal-neuroscience-encoder-open-source",
-      "published_at": "2026-12-25T06:54:09+00:00",
-      "raw_text": "BAAI releases and open-sources BrainToken, which maps eight kinds of neural and behavioral recordings from humans, monkeys and mice into one discrete vocabulary.",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": "https://cms-image.pandaily.com/1/pick5_baai_braintoken_neuroscience_encoder_55ca514769.jpg",
-      "category": "开源项目",
-      "content_type": "研究论文",
-      "depth_score": 0.6,
-      "reason_zh": "跨物种神经数据统一编码器，将八类记录映射到同一离散词表，对神经科学与AI交叉研究有启发。",
-      "summary_zh": "北京智源人工智能研究院（BAAI）发布并开源 BrainToken，这是一个面向跨物种神经数据的统一编码器。该模型将来自人类、猴子和小鼠的八种神经与行为记录映射到同一个离散词表中，试图解决不同物种、不同模态神经数据难以统一表示的问题。统一离散词表的设计有助于跨物种比较与下游建模，为神经科学数据分析和脑机接口研究提供了可复用的基础工具。",
-      "title_zh": "BAAI 发布并开源 BrainToken：跨物种神经数据统一编码器",
-      "weighted_score": 0.71,
-      "score_breakdown": {
-        "source_authority": 0.8,
-        "novelty": 0.8,
-        "impact": 0.6,
         "practical_value": 0.6
       },
-      "story_id": "b0324094edf10422",
+      "story_id": "2b82fa46ee361c43",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "pandaily",
-          "url": "https://pandaily.com/baai-braintoken-cross-species-multimodal-neuroscience-encoder-open-source"
+          "source_id": "zh-juejin",
+          "url": "https://juejin.cn/post/7723379621941919771"
+        }
+      ]
+    },
+    {
+      "id": "2dd57b3e56cf3de5",
+      "source_id": "qbitai",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "published_at": "2026-12-26T06:25:13+00:00",
+      "raw_text": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "category_hint": [
+        "行业动态",
+        "模型发布"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.6,
+      "reason_zh": "对话形式讨论 AI 在芯片设计全链路的落地路径与数据壁垒，对判断行业节奏有参考。",
+      "summary_zh": "文章为与北坡的对话，围绕 AI 在芯片设计全链路的应用展开，涉及前端设计、验证、后端实现等环节的自动化潜力。受访者提出 2027 年前后 AI 与芯片结合可能像 Vibe Coding 一样迎来爆发，并讨论了数据壁垒、工具链生态与行业竞争格局。对话还触及芯片设计数据稀缺、验证闭环难等现实约束，以及初创公司与大厂在其中的不同切入点。",
+      "title_zh": null,
+      "weighted_score": 0.55,
+      "score_breakdown": {
+        "source_authority": 0.55,
+        "novelty": 0.6,
+        "impact": 0.5,
+        "practical_value": 0.55
+      },
+      "story_id": "c2f2b02215dd3cc9",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519644.html"
         }
       ]
     }
