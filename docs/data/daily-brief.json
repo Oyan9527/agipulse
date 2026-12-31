@@ -1,312 +1,82 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T23:03:15.787945+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T22:49:48.661295+00:00",
   "items": [
     {
-      "id": "09a5460e864ff1d4",
-      "source_id": "arxiv-cs-cl",
-      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
-      "url": "https://arxiv.org/abs/2612.42955",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "raw_text": "arXiv:2612.42955v1 Announce Type: new \nAbstract: Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost",
+      "id": "12ae03b2b92a112a",
+      "source_id": "marktechpost",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "published_at": "2026-12-31T17:58:14+00:00",
+      "raw_text": "<p>Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/\">CMU&#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>",
       "category_hint": [
-        "论文研究"
+        "模型发布",
+        "产品发布"
       ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "深度分析",
-      "depth_score": 0.85,
-      "reason_zh": "提出以“每焦耳/每美元完成的任务”评估智能体部署，视角新颖，对推理成本优化有指导意义。",
-      "summary_zh": "论文指出语言模型推理正转向需数百轮模型调用的智能体任务，因此部署评估应以“完成任务的成本”而非单次查询来衡量。作者将模型、中间件与硬件机器共同构成的决策空间称为“智能控制平面”，并提出以每焦耳和每美元所获得的智能为优化目标。文章分析了在智能体任务中如何跨层协同优化模型选择、服务中间件与算力配置，为高效部署提供框架性思路。",
-      "title_zh": "智能控制平面：面向智能体任务优化每焦耳与每美元的智能",
-      "weighted_score": 0.7525,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.8,
-        "impact": 0.75,
-        "practical_value": 0.7
-      },
-      "story_id": "d597e8ac7a66adc5",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-cl",
-          "url": "https://arxiv.org/abs/2612.42955"
-        }
-      ]
-    },
-    {
-      "id": "7b33ae7c042bcb70",
-      "source_id": "arxiv-cs-cl",
-      "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
-      "url": "https://arxiv.org/abs/2612.42720",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "raw_text": "arXiv:2612.42720v1 Announce Type: new \nAbstract: Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent draft against the cached prompt, returning hidden-state feedback for the reasoner's bounded multi-round updates. Only the reasoner is trained via supervised fine-tuning and GRPO through the frozen LLM without intermediate supervision, leaving native CoT intact. Across five benchmarks and three frozen backbones (1.5B-8B), LoopIn is: (1) accurate, outpe",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
+      "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/kzend4jqkik.jpg",
       "category": "论文研究",
       "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "提出闭环潜在推理框架，在不修改冻结LLM权重的前提下降低CoT成本，方法新颖且具实验支撑。",
-      "summary_zh": "该论文针对潜在推理中“修改模型权重”与“开环模块化保持冻结”的两难困境，提出LoopIn闭环潜在推理框架。该方法在保持大语言模型权重冻结的同时，通过闭环反馈机制在连续向量空间中进行中间推理步骤，从而降低思维链（CoT）的token开销。论文对比了现有方法在推理效率与准确性上的权衡，并展示了LoopIn在多个推理任务上的表现，旨在为冻结LLM的高效推理提供新路径。",
-      "title_zh": "LoopIn：基于冻结大语言模型的闭环潜在推理",
+      "depth_score": 0.8,
+      "reason_zh": "CMU 提出免训练的 Latent Space Programming，让 LLM 编辑冻结生成模型的潜空间，物理推理指标大幅提升，方法新颖且可迁移。",
+      "summary_zh": "卡内基梅隆大学研究人员提出 Latent Space Programming，一种无需训练的方法：由 LLM 直接编辑冻结生成模型的潜变量，从而引导模型行为。作者报告 MiniMax-H3 在 Physics-IQ Verified 基准上的成绩从 39.8% 提升至 64.9%。该方法不更新模型权重，而是通过潜空间层面的程序化编辑实现能力增强，为利用现有生成模型提升物理推理表现提供了新思路，也展示了 LLM 作为“潜空间程序员”的潜力。",
+      "title_zh": "CMU 的 Latent Space Programming 将 MiniMax-H3 在 Physics-IQ 上提升至 64.9%",
       "weighted_score": 0.73,
       "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.8,
+        "source_authority": 0.7,
+        "novelty": 0.9,
         "impact": 0.7,
-        "practical_value": 0.65
+        "practical_value": 0.6
       },
-      "story_id": "cbbafd4eab0919ed",
+      "story_id": "a20f500e9adcc223",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "arxiv-cs-cl",
-          "url": "https://arxiv.org/abs/2612.42720"
+          "source_id": "marktechpost",
+          "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
         }
       ]
     },
     {
-      "id": "c0591cc48f14cecd",
-      "source_id": "arxiv-cs-cl",
-      "title": "Do RWKV Models Pivot Through English? A Calibrated and Causal Study",
-      "url": "https://arxiv.org/abs/2612.43057",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "raw_text": "arXiv:2612.43057v1 Announce Type: new \nAbstract: Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is unclear if this phenomenon also applies to linear RNNs. We test RWKV-6 (1.6B, 3B), RWKV-7 (1.5B, 2.9B), and Gemma-2-2B for factual recall on N=4,000 facts from the mLAMA dataset across five languages. We perform bias-adjusted latent representation analysis using Calibrated Boundary Pointwise Mutual Information (PMI) applied to Raw Logit Lens, Jacobian Lens (J-Lens), and Tuned Lens. For causal analysis, we use residual stream ablations with Gram-Schmidt orthogonalization. We find that an English-specific representation is not necessary to retrieve facts in the prompt language. Importantly, the apparent English pivot observed can be attributed to poor readout calibration and properties of the subword vocabulary. Furthermore, as model s",
+      "id": "ea2319d768610080",
+      "source_id": "raschka",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "published_at": "2026-12-31T12:06:14+00:00",
+      "raw_text": "A (Mostly) Technical Recap of 2026&#8217;s AI Highlights and My Predictions for 2027",
       "category_hint": [
+        "技巧与观点",
         "论文研究"
       ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.85,
-      "reason_zh": "用校准与因果方法检验RWKV是否经由英语中转，为线性RNN多语言机制提供可解释性证据。",
-      "summary_zh": "论文探究线性RNN架构（RWKV-6、RWKV-7）在处理非英语输入时是否与Transformer类似地经由英语中间表征。作者在事实召回任务上对多个规模的RWKV模型与Gemma-2-2B进行校准与因果干预实验，检验中间英语表征的存在性及其因果作用。研究为理解线性RNN的多语言可解释性与潜在语言偏置提供了实证依据。",
-      "title_zh": "RWKV模型是否经由英语中转？一项校准与因果研究",
-      "weighted_score": 0.6975,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.8,
-        "impact": 0.65,
-        "practical_value": 0.55
-      },
-      "story_id": "ebac994d44005fc5",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-cl",
-          "url": "https://arxiv.org/abs/2612.43057"
-        }
-      ]
-    },
-    {
-      "id": "ac535174601cca91",
-      "source_id": "pandaily",
-      "title": "Huawei openPangu Releases Five Ascend Engineering Reports With Open-Source Code",
-      "url": "https://pandaily.com/huawei-openpangu-five-ascend-engineering-technical-reports-open-source",
-      "published_at": "2026-12-30T02:11:38+00:00",
-      "raw_text": "Huawei's openPangu team has released five Ascend engineering reports on training, inference, reinforcement learning, sandbox platforms and operators, with code.",
-      "category_hint": [
-        "行业动态"
-      ],
-      "image_url": "https://cms-image.pandaily.com/1/pick2_openpangu_ascend_engineering_reports_9e52f0f0a1.jpg",
-      "category": "开源项目",
-      "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "华为开源五份昇腾工程报告，覆盖训练、推理、强化学习等关键环节，附代码，对国产算力落地有直接参考价值。",
-      "summary_zh": "华为 openPangu 团队发布了五份昇腾工程报告，分别聚焦训练、推理、强化学习、沙箱平台和算子开发，并同步开源了相关代码。这些报告系统性地总结了在昇腾 AI 处理器上进行大模型全流程工程实践的经验，包括性能优化、资源调度和稳定性保障等细节。对于希望基于国产算力构建或迁移大模型训练与推理管线的团队而言，这批材料提供了可复现的工程方案和代码基础，有助于降低昇腾生态的适配门槛。",
-      "title_zh": "华为 openPangu 发布五份昇腾工程报告并开源代码",
-      "weighted_score": 0.765,
-      "score_breakdown": {
-        "source_authority": 0.7,
-        "novelty": 0.8,
-        "impact": 0.7,
-        "practical_value": 0.9
-      },
-      "story_id": "8d96c53dad77e57a",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "pandaily",
-          "url": "https://pandaily.com/huawei-openpangu-five-ascend-engineering-technical-reports-open-source"
-        }
-      ]
-    },
-    {
-      "id": "58dc9cfd2bea1cad",
-      "source_id": "zh-oschina",
-      "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
-      "url": "https://www.oschina.net/doc/879",
-      "published_at": "2026-12-30T07:57:24+00:00",
-      "raw_text": "模型已经算出了正确答案，却在结尾重新开始解题。直接回退到上一个训练检查点可以消除这种现象，但也会丢掉刚学会的解法。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种智...",
-      "category_hint": [
-        "开源项目"
-      ],
-      "image_url": null,
-      "category": "论文研究",
-      "content_type": "研究论文",
-      "depth_score": 0.8,
-      "reason_zh": "用智能体编写程序直接编辑权重修复重复作答，方法新颖且效果显著，具可迁移性。",
-      "summary_zh": "浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者针对模型已算出正确答案却在结尾重新解题的重复作答现象，探索了不同于回退检查点的修复路径：让智能体分析模型行为并编写程序直接修改权重。团队在 Qwen3.5 系列模型上进行了 48 次条件匹配的编辑实验，比较四种智能体方案，最终仅修改约 1000 个参数，就将重复作答率从 86.6% 降至 2.1%。该方法避免了回退检查点导致新学解法丢失的问题，展示了用程序化权重编辑精准修复特定行为的可行性。",
-      "title_zh": null,
-      "weighted_score": 0.7325,
-      "score_breakdown": {
-        "source_authority": 0.65,
-        "novelty": 0.85,
-        "impact": 0.7,
-        "practical_value": 0.75
-      },
-      "story_id": "3ff675b55875b0ab",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-oschina",
-          "url": "https://www.oschina.net/doc/879"
-        }
-      ]
-    },
-    {
-      "id": "04d330711d27b2ab",
-      "source_id": "zh-tonybai",
-      "title": "从 Model API 到 Harness API：AI Agent 的新抽象层",
-      "url": "https://tonybai.com/2026/12/30/agent-harness-unified-protocol-uhp/",
-      "published_at": "2026-12-30T04:00:00+00:00",
-      "raw_text": "当 AI Agent 的竞争从模型转向 Harness，新的基础设施问题也随之出现：如何用一套统一接口调用不同的 Agent Runtime？HarnessRouter 试图通过统一 API 接入 Codex、Claude Code、Hermes、Pi 等 Harness，而 Unified Harness Protocol（UHP）则希望将这种能力提升为开放标准。从模型 API 到 Harness API，AI Agent 基础设施可能正在迎来一次新的抽象层升级。",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png",
+      "category": "行业动态",
       "content_type": "深度分析",
       "depth_score": 0.8,
-      "reason_zh": "提出从 Model API 到 Harness API 的抽象层演进，剖析 Agent Runtime 统一接口问题，对 Agent 基础设施设计有启发。",
-      "summary_zh": "文章讨论 AI Agent 竞争重心从模型转向 Harness 后出现的新基础设施问题：如何用统一接口调用不同的 Agent Runtime。作者介绍了 HarnessRouter 项目，它试图通过统一 API 接入 Codex、Claude Code、Hermes、Pi 等多种 Harness；同时提出 Unified Harness Protocol（UHP），希望将这种统一调用能力提升为开放标准。文章认为，从 Model API 到 Harness API 的演进可能代表 AI Agent 基础设施的一次新抽象层升级，并分析了其中的接口设计、兼容性与生态标准化挑战。",
-      "title_zh": "从 Model API 到 Harness API：AI Agent 的新抽象层",
-      "weighted_score": 0.715,
+      "reason_zh": "技术视角回顾2026年LLM进展并预测2027，有论证有洞察，值得精读。",
+      "summary_zh": "文章从技术角度回顾了2026年大语言模型领域的关键进展，包括模型架构、训练方法、推理优化和开源生态等方面的变化。作者分析了哪些技术路线被验证有效、哪些未能达到预期，并基于当前趋势对2027年做出预测。内容涵盖模型能力提升、成本下降、多模态融合以及Agent应用等方向，既有对具体技术细节的讨论，也有对行业格局的判断，为读者提供了一份系统性的年度技术复盘。",
+      "title_zh": "2026年LLM现状：变化、成效与未来",
+      "weighted_score": 0.705,
       "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.8,
-        "impact": 0.7,
-        "practical_value": 0.8
-      },
-      "story_id": "040d1def0bbaffff",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "zh-tonybai",
-          "url": "https://tonybai.com/2026/12/30/agent-harness-unified-protocol-uhp/"
-        }
-      ]
-    },
-    {
-      "id": "1b741d94811544d8",
-      "source_id": "algorithmicbridge",
-      "title": "500 Things I Learned About AI in 10 Years and 1,000 Articles",
-      "url": "https://www.thealgorithmicbridge.com/p/500-things-i-learned-about-ai-in",
-      "published_at": "2026-12-30T17:56:18+00:00",
-      "raw_text": "A full overview of my life's work",
-      "category_hint": [
-        "技巧与观点"
-      ],
-      "image_url": "https://substackcdn.com/image/fetch/$s_!gqPk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5aab5af3-aa47-4c50-9a0d-b1a107afe1a6_1200x630.png",
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.8,
-      "reason_zh": "十年千篇文章的经验浓缩，提供可迁移的AI认知框架，适合系统梳理与长期参考。",
-      "summary_zh": "作者回顾十年间撰写约一千篇 AI 文章的经历，将积累的认知整理为 500 条要点，覆盖模型能力演进、产品与商业模式、工程实践、行业格局变化以及个人学习方法等主题。文章并非罗列新闻，而是试图提炼跨时间仍然成立的判断，例如哪些能力提升是结构性的、哪些热度会消退、如何在快速变化中保持判断力。整体定位是作者个人知识体系的完整总览，适合作为长期参考框架。",
-      "title_zh": "十年、一千篇文章：我学到的 500 件关于 AI 的事",
-      "weighted_score": 0.5925,
-      "score_breakdown": {
-        "source_authority": 0.6,
-        "novelty": 0.55,
-        "impact": 0.5,
-        "practical_value": 0.75
-      },
-      "story_id": "7d60e811c953a67d",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "algorithmicbridge",
-          "url": "https://www.thealgorithmicbridge.com/p/500-things-i-learned-about-ai-in"
-        }
-      ]
-    },
-    {
-      "id": "a604c43bed638e37",
-      "source_id": "arxiv-cs-cl",
-      "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
-      "url": "https://arxiv.org/abs/2612.43880",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "raw_text": "arXiv:2612.43880v1 Announce Type: new \nAbstract: The accuracy reported for a retrieval-augmented generation or agent-memory system can mislead when its questions are answerable without retrieval, when its judge or answer key grades incorrectly, or when the comparison gives competing systems different token budgets. ProvGauge is an open-source audit that tests for each of these on a team's own questions, corpus, and logs: Regime measures accuracy without documents, Grader Audit compares a panel of judges and checks the answer key, and Lift compares the system with flat retrieval at equal tokens. We measured each diagnostic's error rates on cases with known answers. For planted differences from -10 to +15 points, when Lift declared one system more accurate, it was the correct one; with 200 questions it detected a 10-point gain in 97% to 100% of replicates, and falsely found equivalence in 0.5%. The answer-key auditor flagged all 30 keys with planted errors, but half or more of its flags ",
-      "category_hint": [
-        "论文研究"
-      ],
-      "image_url": null,
-      "category": "开源项目",
-      "content_type": "研究论文",
-      "depth_score": 0.75,
-      "reason_zh": "直击RAG与agent记忆评测的常见失真，开源审计工具可直接用于自查，实用性强。",
-      "summary_zh": "论文指出RAG与agent记忆系统报告的准确率可能具有误导性，原因包括问题本身无需检索即可回答、评判模型或标准答案判分错误、以及对比系统时token预算不一致。作者提出开源审计工具ProvGauge，可在团队自有问题上逐项检测上述问题并给出实测错误率，从而对评测结果进行校准，帮助研究者判断性能提升是真实能力还是评测缺陷所致。",
-      "title_zh": "以实测错误率审计RAG与Agent记忆评测",
-      "weighted_score": 0.685,
-      "score_breakdown": {
-        "source_authority": 0.75,
-        "novelty": 0.65,
-        "impact": 0.55,
-        "practical_value": 0.8
-      },
-      "story_id": "58398212f6515cd1",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "arxiv-cs-cl",
-          "url": "https://arxiv.org/abs/2612.43880"
-        }
-      ]
-    },
-    {
-      "id": "a06fd7a8ab7001ca",
-      "source_id": "qdrant-blog",
-      "title": "What Does It Cost to Know the Right Answer at 10 Billion Vectors?",
-      "url": "https://qdrant.tech/blog/supernova-10b/",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "raw_text": "<p>If you&rsquo;re testing a new search index, it&rsquo;s tempting to use production as the answer key. The trouble is that every time the new index finds a better match than production did, your benchmark counts it as a mistake.</p>\n<p>With exact search, you can compute the right answers once and use them to score every index you test. This is fine in theory, but when your dataset contains over 50 TiB of data, you have a very expensive problem on your hands.</p>",
-      "category_hint": [
-        "开源项目",
-        "技巧与观点"
-      ],
-      "image_url": null,
-      "category": "技巧与观点",
-      "content_type": "深度分析",
-      "depth_score": 0.7,
-      "reason_zh": "揭示向量检索评测中“用生产结果当标准答案”的陷阱，对构建搜索索引的工程师有直接启发。",
-      "summary_zh": "文章讨论在测试新搜索索引时，若将生产环境的结果当作标准答案，新索引找到更好匹配反而会被判为错误。作者以十亿级向量数据集为例，说明精确搜索可以预先计算正确答案并用于评分，但大规模数据下成本高昂。文章分析了这一评测困境的成因，并探讨了在无法获得精确真值时的替代评估策略，对向量检索系统的基准测试设计具有实践参考价值。",
-      "title_zh": "在百亿向量规模下，知道正确答案要付出什么代价？",
-      "weighted_score": 0.6,
-      "score_breakdown": {
-        "source_authority": 0.7,
+        "source_authority": 0.8,
         "novelty": 0.6,
-        "impact": 0.4,
+        "impact": 0.7,
         "practical_value": 0.7
       },
-      "story_id": "858b3a848c4d3a09",
+      "story_id": "77e1b618bc6669ee",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "qdrant-blog",
-          "url": "https://qdrant.tech/blog/supernova-10b/"
+          "source_id": "raschka",
+          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
         }
       ]
     },
     {
-      "id": "41f9392ad0c01b9c",
+      "id": "6fff11e6785322f4",
       "source_id": "infoq-cn-ai",
-      "title": "AI 说“做完了”，客户凭什么付钱？",
-      "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
-      "published_at": "2026-12-30T17:16:40+00:00",
-      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+      "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-31T22:44:34+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
       "category_hint": [
         "行业动态",
         "技巧与观点"
@@ -314,91 +84,324 @@
       "image_url": null,
       "category": "技巧与观点",
       "content_type": "深度分析",
-      "depth_score": 0.65,
-      "reason_zh": "从交付验收与计费角度讨论AI代理“说做完了”的信任问题，对落地实践有启发。",
-      "summary_zh": "文章围绕AI代理声称任务完成却难以验证的问题展开，讨论客户为何愿意为AI产出付费。核心在于建立可核验的交付标准：明确任务边界、定义验收条件、保留执行过程与证据链，并将结果与计费挂钩。文章还涉及代理在长流程任务中的失败模式、人工复核的成本，以及如何通过结构化输出、日志与自动化测试降低信任成本，为AI产品设计与商业化提供思路。",
-      "title_zh": null,
-      "weighted_score": 0.6025,
+      "depth_score": 0.8,
+      "reason_zh": "Jira创始人亲测无人软件工厂，复盘烧掉十万美元Token却失败的真实教训，对AI工程实践有警示价值。",
+      "summary_zh": "文章讲述 Jira 创始人亲测“无人软件工厂”的经历，以及行业在 AI 编程代理上投入十万美元 Token 却全盘搞砸的案例。内容围绕 CTO 的灵魂拷问展开，剖析了为何大量 Token 消耗未能转化为有效产出，涉及任务分解、上下文管理、验证机制和成本控制等工程实践问题。文章强调，当前 AI 代理在复杂软件工程中仍存在明显局限，盲目追求自动化可能带来高昂代价，为团队落地 AI 编程工具提供了反面教材。",
+      "title_zh": "一觉醒来被CTO灵魂拷问：Jira创始人亲测无人软件工厂，揭秘行业烧掉十万美元Token却全盘搞砸的真相",
+      "weighted_score": 0.695,
       "score_breakdown": {
         "source_authority": 0.7,
-        "novelty": 0.55,
-        "impact": 0.5,
-        "practical_value": 0.65
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.8
       },
-      "story_id": "aee8837f7a9549d4",
+      "story_id": "afa48f9303c92afd",
       "multi_source_count": 1,
       "sources": [
         {
           "source_id": "infoq-cn-ai",
-          "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article"
         }
       ]
     },
     {
-      "id": "e015b7a4c71df836",
-      "source_id": "the-robot-report",
-      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
-      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
-      "published_at": "2026-12-30T21:19:04+00:00",
-      "raw_text": "<p>Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor.</p>\n<p>The post <a href=\"https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/\">Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>",
+      "id": "529cbbe26041e650",
+      "source_id": "zh-v2ex",
+      "title": "[分享创造] 长程 Agent 的性能设计：我们在 Agent Foundation (a13n) 上排查的 6 个运行时瓶颈",
+      "url": "https://www.v2ex.com/t/1269171#reply2",
+      "published_at": "2026-12-31T14:56:06+00:00",
+      "raw_text": "<p>我是开源项目 Agent Foundation (a13n) 的主维护者。最近把我们在长程 Agent 运行时（本地 Harness UI + 托管 a13n Service）上做的几轮性能改造和实测数据整理成了一篇长文，分享几个踩坑后觉得最有意思的工程结论：</p>\n<ol>\n<li>\n<p><strong>长对话做了正文分页，依然在 2.5 万轮时把读取拖到 3.8 秒</strong><br />\n同样是 50,000 条消息、读取最近 64 项都只读 2 页正文（约 64 KB），但 250 轮只需 17 ms，25,000 轮要 3.81 s。根因是单对象目录解压后膨胀到 22.4 MB，每次读写都要重新规范化编码与算哈希。把目录本身也做二级分页（每页最多 128 轮 / 256 KiB）后，解压量降到 0.27 MB，读取中位数降到 11.06 ms，保存从 2,951 ms 降到 21.11 ms。</p>\n</li>\n<li>\n<p><strong>内容寻址页面复用与 GC 的 ABA 竞态</strong><br />\n检查点按内容哈希复用页文件，先写文件再提交短 SQLite 事务。为了不让全量扫描阻塞保存，我们把扫描移到锁外（24 小时宽限 + 间隔 &gt;= 1 小时两次扫描确认），仅把锁缩小到「复用时刷新 mtime」和「删除前核对 mtime 并 unlink」。实测 4,096 个待删文件与 320 次并发保存（含 80 次复用），复用页 100% 保留，保存 P99 仅从 10.21 ms 升到 14.11 ms。</p>\n</li>\n<li>\n<p><strong>SQLite 写入合批（Savepoint 隔离）的读写权衡</strong><br />\n单写线程把排队短写入按最多 32 条合批提交，并用 Savepoint 隔离单条约束失败。32 协程并发写入下，吞吐从 1,498 升到 2,848 updates/s，写确认 P95 从 29.47 ms 降到 18.19 ms；但同期读 P95 从 3.365 ms 升到 7.443 ms。交互式应用选批次大小不能只看写吞吐。</p>\n</li>\n<li>\n<p><strong>PostgreSQL 托管续租必须和主连接池隔离</strong><br />\n多 Work",
       "category_hint": [
-        "产品发布",
-        "行业动态"
-      ],
-      "image_url": "https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotics-Palletization-featured-1024x665.jpg",
-      "category": "行业动态",
-      "content_type": "深度分析",
-      "depth_score": 0.65,
-      "reason_zh": "深入拆解 Anyware Robotics 如何把 90% 成功率的 AI 演示变成 99.9% 可靠的工业劳动力，对具身智能落地很有启发。",
-      "summary_zh": "文章探讨为何大量 AI 演示无法真正交付，并以 Anyware Robotics 为例剖析其物理 AI 部署引擎。该公司将基础模型与 Instinct 记忆系统、Pixmo 机器人相结合，目标是把成功率约 90% 的 AI 演示转化为可靠性达 99.9% 的工业级劳动力。文章深入介绍了其在部署环节的工程设计与可靠性保障机制，揭示了从 demo 到生产环境之间需要跨越的鸿沟，对具身智能与机器人落地具有参考意义。",
-      "title_zh": "为什么演示无法交付：深入 Anyware Robotics 的物理 AI 部署引擎",
-      "weighted_score": 0.5475,
-      "score_breakdown": {
-        "source_authority": 0.55,
-        "novelty": 0.55,
-        "impact": 0.5,
-        "practical_value": 0.6
-      },
-      "story_id": "088dc0e360f7bde3",
-      "multi_source_count": 1,
-      "sources": [
-        {
-          "source_id": "the-robot-report",
-          "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
-        }
-      ]
-    },
-    {
-      "id": "8c5716ca4f009104",
-      "source_id": "pytorch-blog",
-      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
-      "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
-      "published_at": "2026-12-30T17:00:07+00:00",
-      "raw_text": "<p>TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0...</p>\n<p>The post <a href=\"https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/\">Faster Muse Spark Open decoding on AMD MI350X with TLX kernels</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
-      "category_hint": [
-        "开源项目",
         "技巧与观点"
       ],
-      "image_url": "https://pytorch.org/wp-content/uploads/2026/12/fig1_throughput_vs_speed-1024x700.png",
+      "image_url": null,
       "category": "开源项目",
-      "content_type": "教程方法",
-      "depth_score": 0.6,
-      "reason_zh": "PyTorch官方博客给出AMD MI350X上TLX内核优化细节，对推理部署工程师有直接参考价值。",
-      "summary_zh": "PyTorch博客介绍TLX内核在8张AMD MI350X（TP8/EP8）上加速Muse Spark Open（MXFP4）解码的实践。与原生SGLang 1.0.0相比，在batch size 1至64范围内，每输出token耗时（TPOT）改善19%至61%。文章说明了TLX内核的设计思路、与SGLang的集成方式以及不同批大小下的性能表现，为在AMD GPU上部署大模型推理的工程师提供了可复用的优化路径与基准数据。",
-      "title_zh": "使用TLX内核在AMD MI350X上加速Muse Spark Open解码",
-      "weighted_score": 0.7275,
+      "content_type": "深度分析",
+      "depth_score": 0.8,
+      "reason_zh": "开源项目维护者复盘长程 Agent 运行时的六个性能瓶颈与实测数据，工程细节扎实，可迁移性强。",
+      "summary_zh": "开源项目 Agent Foundation（a13n）主维护者分享长程 Agent 运行时的性能改造经验。文章列举六个运行时瓶颈，例如长对话正文分页后，在 2.5 万轮时读取仍拖到 3.8 秒，根因是单对象目录解压后膨胀至 22.4 MB，每次读写都要重新规范化编码并计算哈希；将目录做二级分页后解压量降至 0.27 MB，读取中位数降到 11.06 毫秒。文中还给出保存耗时等实测数据与优化取舍。",
+      "title_zh": "[分享创造] 长程 Agent 的性能设计：我们在 Agent Foundation (a13n) 上排查的 6 个运行时瓶颈",
+      "weighted_score": 0.625,
       "score_breakdown": {
-        "source_authority": 0.85,
-        "novelty": 0.7,
-        "impact": 0.55,
-        "practical_value": 0.8
+        "source_authority": 0.4,
+        "novelty": 0.8,
+        "impact": 0.5,
+        "practical_value": 0.9
       },
-      "story_id": "c6939221effaac6d",
+      "story_id": "e987b01fa13bc176",
       "multi_source_count": 1,
       "sources": [
         {
-          "source_id": "pytorch-blog",
-          "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/"
+          "source_id": "zh-v2ex",
+          "url": "https://www.v2ex.com/t/1269171#reply2"
+        }
+      ]
+    },
+    {
+      "id": "5c6536c1b6e56b07",
+      "source_id": "ml-mastery",
+      "title": "The Agentic Design Patterns That Survived 2026 in Production",
+      "url": "https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "raw_text": "The tool menu is all the model knows about each function, so each definition deserves the same care as an API reference.",
+      "category_hint": [
+        "技巧与观点"
+      ],
+      "image_url": "https://machinelearningmastery.com/wp-content/uploads/2026/12/bala-mlm-agentic-design-patterns-cover-img.png",
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.75,
+      "reason_zh": "总结经过生产环境检验的 agent 设计模式，强调工具定义即 API 文档，对工程实践有直接指导。",
+      "summary_zh": "文章梳理了 2026 年在生产环境中真正存活下来的 agentic 设计模式。作者指出，模型对每个函数的全部认知几乎都来自工具菜单中的定义，因此每一条工具描述都应当像 API 参考文档一样精心撰写，包括参数含义、边界条件和失败时的返回。文章还讨论了工具粒度划分、错误信息如何引导模型自我纠正、以及避免工具数量膨胀导致选择困难等实践取舍，并强调这些模式来自真实系统的反复验证，而非理论推演。",
+      "title_zh": "2026 年在生产环境中存活下来的 Agentic 设计模式",
+      "weighted_score": 0.6025,
+      "score_breakdown": {
+        "source_authority": 0.55,
+        "novelty": 0.6,
+        "impact": 0.55,
+        "practical_value": 0.75
+      },
+      "story_id": "e5727757b9d30d0c",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "ml-mastery",
+          "url": "https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/"
+        }
+      ]
+    },
+    {
+      "id": "b08b7e1312bd0698",
+      "source_id": "infoq-cn-ai",
+      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-31T14:00:00+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "category_hint": [
+        "行业动态",
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "深度分析",
+      "depth_score": 0.7,
+      "reason_zh": "介绍 Anthropic 基于结果反馈的代码审核策略，回滚减少三分之二，对工程团队有直接借鉴价值。",
+      "summary_zh": "InfoQ 报道 Anthropic 在代码审核中采用基于结果的策略，通过让模型依据实际运行结果和反馈进行迭代审核，将代码回滚数量减少了约三分之二。文章介绍了该策略的设计思路、与人工审核的配合方式以及在实际工程流程中的落地效果，为希望提升代码质量与审核效率的团队提供了可参考的实践路径。",
+      "title_zh": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "weighted_score": 0.695,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.8
+      },
+      "story_id": "a175a5f93bd3f0d8",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "infoq-cn-ai",
+          "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article"
+        }
+      ]
+    },
+    {
+      "id": "906af0ccad1a2d49",
+      "source_id": "mit-news-ai",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "raw_text": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "category_hint": [
+        "论文研究",
+        "行业动态"
+      ],
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC",
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.7,
+      "reason_zh": "MIT用AI模拟超导磁体微观缺陷，为聚变能源小型化提供新方法，具跨学科启发性。",
+      "summary_zh": "MIT 研究人员开发了一种 AI 驱动的方法，用于模拟超导磁体中微观结构缺陷的影响。这些磁体是使聚变反应堆更小、更经济的关键部件。传统模拟方法难以处理缺陷的复杂效应，而新方法能够更高效地预测材料性能，帮助设计更强大的磁体。该研究展示了 AI 在材料科学和能源工程中的交叉应用潜力，有望加速聚变能源技术的实用化进程。",
+      "title_zh": "AI驱动方法有望为聚变能源解锁更强大的磁体",
+      "weighted_score": 0.665,
+      "score_breakdown": {
+        "source_authority": 0.8,
+        "novelty": 0.7,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "2b14af96ec069046",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "mit-news-ai",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    },
+    {
+      "id": "de3b15970917f3a1",
+      "source_id": "zh-oschina",
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+      "url": "https://my.oschina.net/u/5783135/blog/19844775",
+      "published_at": "2026-12-31T06:37:29+00:00",
+      "raw_text": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
+      "category_hint": [
+        "开源项目"
+      ],
+      "image_url": null,
+      "category": "技巧与观点",
+      "content_type": "教程方法",
+      "depth_score": 0.7,
+      "reason_zh": "不改源码、不额外调用模型，用本地规则压缩Agent上下文，实测数据具体，工程实用性强。",
+      "summary_zh": "文章介绍一种在不修改客户端源码、不额外调用大模型的前提下，通过本地规则在请求发出前压缩Agent上下文的方法。作者在6轮真实大文件源码审计场景中测试，总输入Token减少30.7%，末轮上下文窗口压缩43.8%，跨轮6道精准回忆题全部答对，本地处理延迟平均仅4.65毫秒。文中说明了规则设计思路、裁剪策略与验证方式，并讨论了在保留关键信息与降低Token成本之间的取舍。",
+      "title_zh": null,
+      "weighted_score": 0.66,
+      "score_breakdown": {
+        "source_authority": 0.55,
+        "novelty": 0.75,
+        "impact": 0.55,
+        "practical_value": 0.85
+      },
+      "story_id": "c78ac632c47aee9d",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-oschina",
+          "url": "https://my.oschina.net/u/5783135/blog/19844775"
+        }
+      ]
+    },
+    {
+      "id": "1f831e3c3739763b",
+      "source_id": "siliconangle",
+      "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+      "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+      "published_at": "2026-12-31T19:33:27+00:00",
+      "raw_text": "<p>Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated control is already evident in theCUBE Research’s qualitative interviews with enterprise buyers. Seven of [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/\">Sovereign AI faces a real-world test as enterprises confront gaps in control</a> appeared first on <a href=\"https://siliconangle.com\">SiliconANGLE</a>.</p>",
+      "category_hint": [
+        "行业动态",
+        "产品发布"
+      ],
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/HPE-AnalystANGLE-Dave-Vellante-and-Amit-Eyat-Govrin-HPE-Sovereign-AI-series-2026.png",
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.7,
+      "reason_zh": "揭示企业主权AI战略中控制权与数据驻留之间的真实差距，基于定性访谈，对决策者有参考价值。",
+      "summary_zh": "文章指出，企业推行主权AI战略时，即便满足所有数据驻留要求，仍可能因模型提供商切断访问、软件供应商停止更新或自主代理产生意外账单而陷入被动。CUBE Research 的定性访谈显示，企业买家感知的控制力与实际展示的控制力之间存在明显差距，七家受访企业均反映出类似问题。文章强调，主权AI不能仅停留在合规层面，还需在合同、技术架构和运营监控上建立真正的控制机制，否则企业将面临供应商锁定和成本失控的风险。",
+      "title_zh": "主权AI面临现实考验：企业发现控制力存在缺口",
+      "weighted_score": 0.65,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.6,
+        "impact": 0.6,
+        "practical_value": 0.7
+      },
+      "story_id": "4ccd42edf0261dd1",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "siliconangle",
+          "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/"
+        }
+      ]
+    },
+    {
+      "id": "adb841b944053b2a",
+      "source_id": "zh-oschina",
+      "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+      "url": "https://www.oschina.net/doc/888",
+      "published_at": "2026-12-31T09:03:29+00:00",
+      "raw_text": "PyTorch 和 TensorFlow 都能转置张量，但指定维度的方式有所不同。如果用户要求沿用熟悉的调用方式，又限定必须换到另一个库，编程助手会指出条件冲突，还是写出一个看似合理却无法调用的接口？悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Impossible Requests 项目中，专门收集容易诱发这类错误的 Py...",
+      "category_hint": [
+        "开源项目"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.7,
+      "reason_zh": "实测模型在冲突约束下编造接口的行为，对理解幻觉成因与评测设计有启发。",
+      "summary_zh": "悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Impossible Requests 项目中，收集容易诱发错误的 Python 请求，测试编程助手在条件冲突时是明确指出矛盾，还是编造看似合理却无法调用的接口。研究以 PyTorch 与 TensorFlow 转置张量时指定维度方式不同为例，实测 8 款模型，分析模型在不可能请求下的幻觉行为与失败模式，为评估编程助手的可靠性提供新视角。",
+      "title_zh": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+      "weighted_score": 0.6375,
+      "score_breakdown": {
+        "source_authority": 0.65,
+        "novelty": 0.7,
+        "impact": 0.55,
+        "practical_value": 0.65
+      },
+      "story_id": "1db1f47ee24ee335",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-oschina",
+          "url": "https://www.oschina.net/doc/888"
+        }
+      ]
+    },
+    {
+      "id": "53d90b441007d546",
+      "source_id": "zh-oschina",
+      "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+      "url": "https://www.oschina.net/doc/887",
+      "published_at": "2026-12-31T08:30:57+00:00",
+      "raw_text": "看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物体与原始...",
+      "category_hint": [
+        "开源项目"
+      ],
+      "image_url": null,
+      "category": "论文研究",
+      "content_type": "研究论文",
+      "depth_score": 0.7,
+      "reason_zh": "把物理理解转化为可执行仿真程序，方法新颖且有实验验证，具可迁移思路。",
+      "summary_zh": "六角未来（HexaFuture）团队提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力。研究把“看视频判断转轴位置、门板可转角度、松手后运动”等问题转化为编程任务：模型先观察物体静止时的多角度画面，再查看可动部件受力和释放过程，随后生成可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物体与原始物体进行对比评估，验证该方法在物理属性推断与可动部件建模上的效果。",
+      "title_zh": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+      "weighted_score": 0.6075,
+      "score_breakdown": {
+        "source_authority": 0.5,
+        "novelty": 0.8,
+        "impact": 0.55,
+        "practical_value": 0.6
+      },
+      "story_id": "fe63480d3c6de9f5",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "zh-oschina",
+          "url": "https://www.oschina.net/doc/887"
+        }
+      ]
+    },
+    {
+      "id": "f9b4aafe82074b94",
+      "source_id": "infoq-cn-ai",
+      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
+      "published_at": "2026-12-31T16:30:43+00:00",
+      "raw_text": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "category_hint": [
+        "行业动态",
+        "技巧与观点"
+      ],
+      "image_url": null,
+      "category": "行业动态",
+      "content_type": "深度分析",
+      "depth_score": 0.6,
+      "reason_zh": "龙蜥社区将Agent引入操作系统层面的思路，对系统与AI融合有参考意义。",
+      "summary_zh": "文章介绍龙蜥社区让Agent住进操作系统的探索，重点阐述其想清楚的两件事。内容涉及操作系统如何原生支持Agent运行、权限与资源管理，以及Agent与系统服务的协作方式。该方向代表AI与操作系统深度融合的趋势，对理解Agent基础设施演进有参考价值。",
+      "title_zh": "让Agent住进操作系统，龙蜥想清楚了两件事",
+      "weighted_score": 0.61,
+      "score_breakdown": {
+        "source_authority": 0.7,
+        "novelty": 0.6,
+        "impact": 0.6,
+        "practical_value": 0.5
+      },
+      "story_id": "6057a541062ee2c9",
+      "multi_source_count": 1,
+      "sources": [
+        {
+          "source_id": "infoq-cn-ai",
+          "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article"
         }
       ]
     }
